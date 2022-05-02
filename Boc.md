@@ -1,3 +1,5 @@
+
+![FOOCkrrWQAQxo1G](https://user-images.githubusercontent.com/104762892/166260181-53a6c522-5f53-4d90-8bbe-f931174ac0f3.jpg)
 - Libera Boc dall'incantesimo che lo ha trasformato in albero a "Limgrave". Lo trovi a sud della grazia "Agheel Lake North".
 - Parla con Boc alla "Coastal Cave". Sconfiggi il boss del dungeon e torna da Boc.
 - Consegna a Boc il "Sewing Needle".
