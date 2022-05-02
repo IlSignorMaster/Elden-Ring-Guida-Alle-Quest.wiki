@@ -31,4 +31,4 @@
 - Alla grazia ["East Capital Rampart"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1232&code=mapA) a Leyndell, Boc esprimerà il desiderio di eseguire la rinascita da Rennala. Sarà possibile assistere a due finali di quest:
   - Consegnando una "Larval Tear" e ricaricando l'area, Boc si troverà da [Rennala](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8907&code=mapA). Ricaricando nuovamente l'area Boc morirà;
   - Usa di fronte a Boc la "Prattling Pate: You're Beautiful" e ascolta tutti i suoi dialoghi (ancora non è noto se la sua quest continua dopo questo passaggio).
-
+# [Roderika](https://eldenring.wiki.fextralife.com/Roderika)
