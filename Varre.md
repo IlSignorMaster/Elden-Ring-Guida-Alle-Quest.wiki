@@ -1,3 +1,5 @@
+
+![varre-art-elden-ring-wiki-300px](https://user-images.githubusercontent.com/104762892/166259713-b5628401-8fdf-46e3-8ee6-755720ded7cf.jpg)
 - Ascolta tutti i dialoghi di Varre alla grazia ["The First Step"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA).
 - Ascolta tutti i dialoghi di degli ospiti al "Roundtable Hold".
 - Torna alla grazia "The First Step" e ascolta tutti i dialoghi di Varre.
