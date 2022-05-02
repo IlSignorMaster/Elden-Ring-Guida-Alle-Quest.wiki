@@ -1,4 +1,5 @@
 # [White Mask Varre](https://eldenring.wiki.fextralife.com/White+Mask+Varre)
+### NPC influenzati dalla quest: Hyetta
 - Ascolta tutti i dialoghi di Varre alla grazia ["The First Step"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA).
 - Ascolta tutti i dialoghi di degli ospiti al "Roundtable Hold".
 - Torna alla grazia ["The First Step"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA) e ascolta tutti i dialoghi di Varre.
@@ -16,6 +17,7 @@
 - Verrai invaso da altre maschere bianche. Uccidile per ricevere il set.
 - Interagisci con il segno di evocazione rosso che si trova vicino alla grazia ["Mausoleum Dynasty Midpoint"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4585&code=mapB) per invaderlo.
 # [Boc the Seamster](https://eldenring.wiki.fextralife.com/Boc+the+Seamster)
+### NPC influenzati dalla quest: nessuno
 - Libera Boc dall'incantesimo che lo ha trasformato in albero a [Limgrave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=367&code=mapA).
 - Parla con Boc alla ["Coastal Cave"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=373&code=mapA). Sconfiggi il boss del dungeon e torna da Boc.
 - Consegna a Boc il "Sewing Needle".
@@ -32,3 +34,12 @@
   - Consegnando una "Larval Tear" e ricaricando l'area, Boc si troverà da [Rennala](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8907&code=mapA). Ricaricando nuovamente l'area Boc morirà;
   - Usa di fronte a Boc la "Prattling Pate: You're Beautiful" e ascolta tutti i suoi dialoghi (ancora non è noto se la sua quest continua dopo questo passaggio).
 # [Roderika](https://eldenring.wiki.fextralife.com/Roderika)
+### NPC influenzati dalla quest: Hewg
+ATTENZIONE: Per ricevere le "Spirit of the Jellyfish Ashes's" e successivamente il "Primal Glinstone Blade Tailisman", sarà necessario parlare con Roderika **_prima_** di raggiungere Liurnia.
+  - Ascolta tutti i dialoghi di Roderika alla ["Stormhill Shack"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=536&code=mapA) a Limgrave.
+  - Ottieni il "Chrysalids' Memento" nel ["Stormveil Castle"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=925&code=mapA) e riportalo a Roderika (OPZIONALE).
+  - Parla più volte con Roderika e [Hewg](https://eldenring.wiki.fextralife.com/Smithing+Master+Hewg) al "Roundtable Hold".
+  - Ricaricando l'area Roderika sarà in grado di eseguire la sintonia spiritica.
+  - Dopo aver sconfitto Maliketh ed aver liberato la runa della morte, bisognerà parlare più volte con Roderika e [Hewg](https://eldenring.wiki.fextralife.com/Smithing+Master+Hewg).
+# [D, Hunter of the Dead](https://eldenring.wiki.fextralife.com/D,+Hunter+of+the+Dead)
+### NPC influenzati dalla quest: Gurranq, Fia
