@@ -1,3 +1,4 @@
+# [Boc the Seamster](https://eldenring.wiki.fextralife.com/Boc+the+Seamster)
 - Libera Boc dall'incantesimo che lo ha trasformato in albero a [Limgrave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=367&code=mapA).
 - Parla con Boc alla ["Coastal Cave"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=373&code=mapA). Sconfiggi il boss del dungeon e torna da Boc.
 - Consegna a Boc il "Sewing Needle".
