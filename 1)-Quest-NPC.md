@@ -1,5 +1,5 @@
 # [White Mask Varre](https://eldenring.wiki.fextralife.com/White+Mask+Varre)
-### NPC influenzati dalla quest: Hyetta
+### NPC influenzati dalla quest: [Hyetta](https://eldenring.wiki.fextralife.com/Hyetta)
 ### Azioni che non permettono di concludere la quest: Uccidere Varre prima dell'ivasione
 - Ascolta tutti i dialoghi di Varre alla grazia ["The First Step"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA)
 - Ascolta tutti i dialoghi di degli ospiti al "Roundtable Hold"
@@ -36,7 +36,7 @@
    - Consegnando una "Larval Tear" e ricaricando l'area, Boc si troverà da [Rennala](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8907&code=mapA). Ricaricando nuovamente l'area Boc morirà
    - Usa di fronte a Boc la "Prattling Pate: You're Beautiful" e ascolta tutti i suoi dialoghi (ancora non è noto se la sua quest continua dopo questo passaggio)
 # [Roderika](https://eldenring.wiki.fextralife.com/Roderika)
-### NPC influenzati dalla quest: Hewg
+### NPC influenzati dalla quest: [Hewg](https://eldenring.wiki.fextralife.com/Smithing+Master+Hewg)
 ### Azioni che non permettono di concludere la quest: Uccidere Roderika
 ATTENZIONE: Per ricevere le "Spirit of the Jellyfish Ashes's" e successivamente il "Primal Glinstone Blade Tailisman", sarà necessario parlare con Roderika **_prima_** di raggiungere Liurnia
   - Ascolta tutti i dialoghi di Roderika alla ["Stormhill Shack"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=536&code=mapA) a Limgrave
@@ -45,7 +45,7 @@ ATTENZIONE: Per ricevere le "Spirit of the Jellyfish Ashes's" e successivamente 
   - Ricaricando l'area Roderika sarà in grado di eseguire la sintonia spiritica
   - Dopo aver sconfitto Maliketh ed aver liberato la runa della morte, bisognerà parlare più volte con Roderika e [Hewg](https://eldenring.wiki.fextralife.com/Smithing+Master+Hewg)
 # [D, Hunter of the Dead](https://eldenring.wiki.fextralife.com/D,+Hunter+of+the+Dead)
-### NPC influenzati dalla quest: Gurranq, Fia
+### NPC influenzati dalla quest: [Gurranq](https://eldenring.wiki.fextralife.com/Gurranq+Beast+Clergyman), [Fia](https://eldenring.wiki.fextralife.com/Fia)
 ### Azioni che non permettono di concludere la quest: Uccidere D
   - Puoi trovare D a [Stormhill](https://eldenring.wiki.fextralife.com/Interactive+Map?id=962&code=mapA). Ti parlerà di alcuni nemici alle ["Summonwater Village Ruins"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=965&code=mapA). Dopo averli uccisi torna da D, che ti indicherà dove trovare il teletrasporto per  il ["Bestial Sanctum"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1149&code=mapA) (OPZIONALE)
   - Se non si interagisce con D a Stormhill, si sposterà al "Roundtable Hold", dove ti indicherà dove trovare il teletrasporto per  il ["Bestial Sanctum"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1149&code=mapA) dopo aver trovato la prima radice mortale
@@ -68,7 +68,7 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
   - Torna alla ["Church of Irith"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=842&code=mapA) e consegnagli la chiave. Ricaricando l'area al suo posto troverai uno Scarabeo della Lacrima. Uccidendolo otterrai "Ash of War: Thops's Barrier"
   - Tornando a ["Raya Lucaria Academy"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2305&code=mapA) torverai il suo cadavere
 # [Hyetta](https://eldenring.wiki.fextralife.com/Hyetta)
-### NPC influenzati dalla quest: Melina
+### NPC influenzati dalla quest: [Melina](https://eldenring.wiki.fextralife.com/Melina)
 ### Azioni che non permettono di concludere la quest: Uccidere Hyetta, usare il suo sangue per impregnare il "Lord of Blood’s Favor"
   - Ricevi la "Irina's Letter" da Irina nella ["Weeping Peninsula"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=489&code=mapA)
   - Parla con lei alla grazia ["Lake-Facing Cliffs"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=854&code=mapA) a Liurnia
