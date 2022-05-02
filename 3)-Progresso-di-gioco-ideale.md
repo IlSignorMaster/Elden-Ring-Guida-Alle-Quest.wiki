@@ -1,3 +1,4 @@
+in questa sezione è riportato l'ordine di esplorazione ideale delle regioni dell'Interregno per completare tutte le quest
 # Limgrave West
 # Limgrave East e Mistwood
 # Weeping Peninsula
