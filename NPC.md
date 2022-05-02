@@ -1,3 +1,20 @@
+# [White Mask Varre](https://eldenring.wiki.fextralife.com/White+Mask+Varre)
+- Ascolta tutti i dialoghi di Varre alla grazia ["The First Step"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA).
+- Ascolta tutti i dialoghi di degli ospiti al "Roundtable Hold".
+- Torna alla grazia ["The First Step"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA) e ascolta tutti i dialoghi di Varre.
+- Ottieni una grande runa.
+- Ascolta tutti i dialoghi di [Enia](https://eldenring.wiki.fextralife.com/Enia) al "Roundtable Hold".
+- Torna alla grazia ["The First Step"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA) e ascolta tutti i dialoghi di Varre.
+- Vai alla ["Rose Church"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1326&code=mapA) a Liurnia e ascolta tutti i dialoghi di Varre. Riceverai 5 "Festering Bloody Finger", usali per completare 3 invasioni (vincere o perdere è indifferente).
+- Torna alla ["Rose Church"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1326&code=mapA) e ascolta tutti i dialoghi di Varre. Riceverai il "Lord of Blood’s Favor".
+- Impregna il "Lord of Blood’s Favor" nel sangue di una vergine per ottenere il "Bloodied Lord of Blood’s Favor". Potrai farlo:
+  - Trovando la vergine morta alla ["Church of Inhibition"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1816&code=mapA);
+  - Uccidendo [Irina](https://eldenring.wiki.fextralife.com/Interactive+Map?id=489&code=mapA);
+  - Uccidendo [Hyetta](https://eldenring.wiki.fextralife.com/Interactive+Map?id=854&code=mapA) (questo non permetterà di continuare la quest di Hyetta).
+- Consegna a Varre il "Bloodied Lord of Blood’s Favor". Otterrai un "Bloody Finger" riutilizzabile e la "Pureblood Knight's Medal".
+- Utilizza il "Pureblood Knight's Medal" per raggiungere il "Mohgwyn Palace".
+- Verrai invaso da altre maschere bianche. Uccidile per ricevere il set.
+- Interagisci con il segno di evocazione rosso che si trova vicino alla grazia ["Mausoleum Dynasty Midpoint"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4585&code=mapB) per invaderlo.
 # [Boc the Seamster](https://eldenring.wiki.fextralife.com/Boc+the+Seamster)
 - Libera Boc dall'incantesimo che lo ha trasformato in albero a [Limgrave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=367&code=mapA).
 - Parla con Boc alla ["Coastal Cave"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=373&code=mapA). Sconfiggi il boss del dungeon e torna da Boc.
@@ -14,3 +31,4 @@
 - Alla grazia ["East Capital Rampart"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1232&code=mapA) a Leyndell, Boc esprimerà il desiderio di eseguire la rinascita da Rennala. Sarà possibile assistere a due finali di quest:
   - Consegnando una "Larval Tear" e ricaricando l'area, Boc si troverà da [Rennala](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8907&code=mapA). Ricaricando nuovamente l'area Boc morirà;
   - Usa di fronte a Boc la "Prattling Pate: You're Beautiful" e ascolta tutti i suoi dialoghi (ancora non è noto se la sua quest continua dopo questo passaggio).
+
