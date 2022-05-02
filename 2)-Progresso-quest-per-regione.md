@@ -1,3 +1,4 @@
+In questa sezione sono riportati gli spostamenti degli NPC quando si entra in una nuova area
 # Limgrave
 ### White Face Varre
 * First Step Grace
