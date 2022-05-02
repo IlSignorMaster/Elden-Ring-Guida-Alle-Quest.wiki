@@ -1,4 +1,4 @@
-In questa sezione sono riportati gli spostamenti degli NPC quando si entra in una nuova area
+In questa sezione sono riportati gli spostamenti degli NPC e le aree interessate quando si entra in una nuova regione
 # Limgrave
 ### White Face Varre
 * First Step Grace
