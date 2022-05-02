@@ -1,4 +1,4 @@
-In questa sezione 
+In questa sezione sono riportate tutte le singole quest degli NPC
 # [White Mask Varre](https://eldenring.wiki.fextralife.com/White+Mask+Varre)
 ### NPC influenzati dalla quest: [Hyetta](https://eldenring.wiki.fextralife.com/Hyetta)
 ### Azioni che non permettono di concludere la quest: Uccidere Varre prima dell'ivasione
