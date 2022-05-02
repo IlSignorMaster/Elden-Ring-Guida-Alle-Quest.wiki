@@ -53,7 +53,7 @@ ATTENZIONE: Per ricevere le "Spirit of the Jellyfish Ashes's" e successivamente 
   - Attiva il "Great Lift of Dectus" ad Altus Plateau e parla con Fia al "Roundtable Hold". Otterrai il "Weathered Dagger"
   - Consegnagli il "Weathered Dagger". Ricaricando l'area troverai D morto in una stanza dell'ala destra di "Roundtable Hold"
   - Consegna la sua armatura al gemello di D a [Nokron](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6137&code=mapB)
-# Gurranq Beast Clergyman
+# [Gurranq Beast, Clergyman](https://eldenring.wiki.fextralife.com/Gurranq+Beast+Clergyman)
 ### NPC influenzati dalla quest: nessuno
 ### Azioni che non permettono di concludere la quest: Uccidere Gurranq
   - Parla con Gurranq al ["Bestial Sanctum"](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1149&code=mapA)
