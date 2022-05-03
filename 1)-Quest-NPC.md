@@ -70,7 +70,7 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Tornando a [Raya Lucaria Academy](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2305&code=mapA) torverai il suo cadavere
 # [Hyetta](https://eldenring.wiki.fextralife.com/Hyetta)
 ### NPC influenzati dalla quest: [Melina](https://eldenring.wiki.fextralife.com/Melina)
-### Azioni che non permettono di concludere la quest: Uccidere Hyetta, usare il suo sangue per impregnare il Lord of Blood’s Favor
+### Azioni che non permettono di concludere la quest: Uccidere Hyetta
 * Ricevi la Irina's Letter da Irina nella [Weeping Peninsula](https://eldenring.wiki.fextralife.com/Interactive+Map?id=489&code=mapA)
 * Parla con Hyetta alla grazia [Lake-Facing Cliffs](https://eldenring.wiki.fextralife.com/Interactive+Map?id=854&code=mapA) a Liurnia
 * Consegnale una Shabriri Grape
@@ -85,6 +85,61 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Parla con lei alla [Frenzied Flame Proscription](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7709&code=mapA)
 # [Kenneth Haight](https://eldenring.wiki.fextralife.com/Kenneth+Haight)
 ### NPC influenzati dalla quest: nessuno
-### Azioni che non permettono di concludere la quest: Uccidere Kenneth Haight
+### Azioni che non permettono di concludere la quest: Uccidere Kenneth
 * Incontralo sulle [rovine a nord di Mistwood](https://eldenring.wiki.fextralife.com/Interactive+Map?id=831&code=mapA)
 * Libera [Fort Haight](https://eldenring.wiki.fextralife.com/Interactive+Map?id=958&code=mapA)
+* Torna da Kenneth Haight e comunicagli la conguista di [Fort Haight](https://eldenring.wiki.fextralife.com/Interactive+Map?id=958&code=mapA)
+* Accetta di servirlo
+* Parla con Kenneth Haight a [Fort Haight](https://eldenring.wiki.fextralife.com/Interactive+Map?id=958&code=mapA)
+* Concludendo la quest di [Nepheli Loux](https://eldenring.wiki.fextralife.com/Nepheli+Loux), Kenneth Haight si sposterà nella [Throne Room](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8837&code=mapA) a Stormveil Castle
+# [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+### NPC influenzati dalla quest: [War Counselor Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji), [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd), [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis), [Sorcerer Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier)
+### Azioni che non permettono di concludere la quest: nessuna
+* Quando ottieni Torrent, vai alla [Church of Elleh](https://eldenring.wiki.fextralife.com/Interactive+Map?id=465&code=mapA). Si presenterà sotto il nome di Renna e ti darà la Spirit Calling Bell e le Lone Wolf Ashes
+* Parla con Ranni alla [Ranni's Rise](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8826&code=mapA)
+* Diventa suo cavaliere
+* Parla con [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd), [Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji) e [Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis)
+* Parla di nuovo con Ranni
+* Trova [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd) al [Siofra River](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2799&code=mapB)
+* Parla con [Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis) e ottieni Seluvis's Introduction
+* Consegna Seluvis's Introduction a [Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen) alle [Waypoint Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=707&code=mapA)
+* Sconfiggi [Radahn](https://eldenring.wiki.fextralife.com/Starscourge+Radahn)
+* Vai a Mistwood ed entra nel cratere per arrivare a Nokron
+* Raggiungi [Night's Sacred Ground](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1896&code=mapB) e ottieni la Fingerslayer Blade
+* Consegna la Fingerslayer Blade a Ranni e ottieni la Carian Inverted Statue
+* Vai alla [Carian Study Hall](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2115&code=mapA) e interagisci con l'altare
+* Raggiungi la [Divine Tower of Liurnia](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2120&code=mapA)
+* Ottieni il Cursemark of Death
+* Vai alla grazia [Ainsel River Main](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1963&code=mapB) e ottieni Miniature Ranni
+* Riposa alla grazia [Ainsel River Main](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1963&code=mapB) e parla tre volte con Miniature Ranni
+* Raggiungi [Nokstella](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2704&code=mapB)
+* Sconfiggi Baneful Shadow e ottieni la Discarded Palace Key
+* Vai a [Raya Lucaria Grand Library](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5846&code=mapA) e usa la Discarded Palace Key per sbloccare il forziere e ottenere il Dark Moon Ring
+* Vai al [Lake of Rot](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2710&code=mapB)
+* Interagisci con il sarcofago vicino alla grazia [Grand Cloister](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3002&code=mapB)
+* Sconfiggi [Astel](https://eldenring.wiki.fextralife.com/Astel+Naturalborn+of+the+Void)
+* Procedi al [Moonlight Altar](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1407&code=mapA) e raggiungi la [Cathedral of Manus Celes](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1417&code=mapA)
+* Scendi nel buco e interagisci con Ranni per ricevere la Dark Moon Greatsword
+* Se ottieni il finale Age of Stars, torna alla [Ranni's Rise](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8826&code=mapA) per un dialogo aggiuntivo di Miniature Ranni
+# [Iron Fist Alexander](https://eldenring.wiki.fextralife.com/Iron+Fist+Alexander)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: Uccidere Alexander
+* Libera Alexander a [Stormhill](https://eldenring.wiki.fextralife.com/Interactive+Map?id=772&code=mapA)
+* Parla con Alexander al [Gael Tunnel](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2907&code=mapA)
+* Parla con Alexander al [Redmane Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6121&code=mapA)
+* Dopo aver sconfitto [Radahn](https://eldenring.wiki.fextralife.com/Starscourge+Radahn) parla con Alexander nell'[arena di Radahn](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5415&code=mapA)
+* Libera Alexander a sud della [South of Carian Study Hall](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5416&code=mapA) (OPZIONALE)
+* Parla con Alexander a [Seathewater Terminus](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5417&code=mapA). Otterrai la Jar
+* Sconfiggi Alexander a [Crumbling Farum Azula](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7803&code=mapA)
+# [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd)
+### NPC influenzati dalla quest: [War Counselor Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji), [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+### Azioni che non permettono di concludere la quest: Uccidere Blaidd
+* Alle [Mistwood Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4258&code=mapA) sentirai un ululato
+* Vai da [Kalé](https://eldenring.wiki.fextralife.com/Merchant+Kalé) alla [Church of Elleh](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4&code=mapA) e ottieni il gesto Finger Snap
+* Torna alle [Mistwood Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4258&code=mapA) e usa il gesto per chiamare Blaidd
+* Parla con Blaidd
+* Completa la [Forlorn Hound Evergaol](https://eldenring.wiki.fextralife.com/Interactive+Map?id=766&code=mapA)
+* Parla con Blaidd fuori dalla Evergaol
+* Parla con [Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji)
+* Parla con Blaidd al [Siofra River](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2799&code=mapB) (OPZIONALE)
+* Torna alle [Mistwood Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4258&code=mapA) dove troverai un messaggio lasciato da Blaidd
