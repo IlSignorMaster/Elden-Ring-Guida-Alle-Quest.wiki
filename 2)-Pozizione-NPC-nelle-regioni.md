@@ -221,7 +221,7 @@ In questa sezione sono riportate le posizioni degli NPC nelle varie regioni
 * [Grazia Dragon Temple Altar](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7803&code=mapA)
 ### Knight Bernahl
 * [Vicino alla grazia Beside Great Bridge](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4505&code=mapA) (invasione)
-# City of Ash
+# Lyndell, Ashen Capital
 ### Brother Corhyn
 * [Statua Lancia a Spirale](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7716&code=mapC)
 ### Goldmask
