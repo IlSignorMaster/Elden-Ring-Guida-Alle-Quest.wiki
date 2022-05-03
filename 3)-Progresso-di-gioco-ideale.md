@@ -159,7 +159,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Parla con Iji e ricarica l'area per ottenere il suo elmo e la sua Bell Bearing
 # Altus Plateau
 ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà di portarti a Volcano Manor. Non bisogna parlare con lei qui)
-* Riposa alla prima grazia e parla con Corhyn a Roundtable Hold per iniziare la sua quest (la quest inizia anche se sconfiggi Mad Tongue Alberich al piano inferiore di Roundtable Hold)
+* Riposa alla prima grazia e parla con Corhyn a Roundtable Hold per iniziare la sua quest (la quest inizia anche se sconfiggi Mad Tongue Alberich al piano inferiore di Roundtable Hold e ottieni il Cipher Pata)
 * Parla con Millicent (se non la trovi, Millicent potrebbe essere alla Gowry's Shack a Caelid)
 * Ottieni la Valkyrie's Prosthesis al Shaded Castle e consegnala a Millicent (dopo averlo fatto si sblocca un nuovo dialogo e un nuovo incantesimo da Gowry)
 * Parla con Boc alla grazia Altus Highway Junction
