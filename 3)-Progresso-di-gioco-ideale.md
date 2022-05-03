@@ -1,6 +1,10 @@
 In questa sezione è riportato l'ordine di esplorazione ideale delle regioni dell'Interregno per completare tutte le quest
 
 I confini delle regioni dell'Interregno puoi trovarle [qui](https://eldenring.wiki.fextralife.com/file/Elden-Ring/game_progress_route_map_elden_ring_wiki_guide_2560px.jpg?v=1648007543931)
+# Regioni che non presentano eventi di quest
+* Stormhill
+* Dragonbarrow
+* Ainsel River Underground
 # Limgrave West
 * Parla con Varre
 * Inizia la quest di Boc
@@ -67,20 +71,49 @@ I confini delle regioni dell'Interregno puoi trovarle [qui](https://eldenring.wi
 * Vai alla Church of Vows e ottieni il Gold Sewing Needle
 * Vai alla grazia East Raya Lucaria Gate e parla con Boc
 * Siediti alla grazia e parla di Boc con Melina
-# Ainsel River (sotterraneo)
-* Libera esplorazione
+# Roundtable Hold
+* Parla più volte con Fia e Rogier per proseguire le loro quest
 # Liurnia of the Lakes West
 * Trova il Village of Albinaurics e parla con Nepheli Loux
 * Ottieni la Secret Medallion Key da Albus
 * Torna a parlare con Latenna
+* Vai alla Revenger's Shack e sconfiggi Edgar (invasore)
+* Vai alla grazia Gate Town Bridge e consegna la Shabriri Grape a Hyetta
+* Vai alla Bellum Church e consegna la Fingerprint Grape a Hyetta
+* Vai alla Chapel of Anticipation e ottieni The Stormhawk King
 * Parla con Iji
-* Inizia la quest di Ranni
-# Siofra River (sotterraneo)
-* Libera esplorazione
+* Parla con Ranni e dille degli studi di Rogier
+# Roundtable Hold
+* Subirai un invasione da parte di Ensha nella Main Hall
+* Parla con Rogier
+# Liurnia of the Lakes West
+* Diventa cavaliere di Ranni
+* Parla con Seluvis e ottieni la Seluvis's Potion (ATTENZIONE: proseguire nella quest di Seluvis potrebbe interrompere la quest di Ranni. Per poter continuare la quest di Ranni dopo aver concluso la quest di Seluvis, basta chiedere l'assoluzione alla Church of Vows)
+* Trova la stanza segreta di Seluvis nascosta da un pavimento illusorio nelle rovine tra Ranni's Rise e Renna's Rise e trova il manichino di Sellen nascosto dietro una parete illusoria
+* Parla con Seluvis e acquista un manichino
+* Parla di nuovo con Seluvis
+# Limgrave East
+* Parla con Sellen e ottieni informazioni su Radahn
+# Rundtable Hold
+* Parla con Rogier
+* Consegna a Gideon la Seluvis's Potion
+* Consegna The Stormhawk King a Nepheli Loux
+* Parla più volte con Nepheli Loux e Gideon
+# Siofra River Underground
+* Parla con Blaidd
 # Caelid South
-* Trova Alexander
-* Parla con Gowry e Millicent
+* Trova Alexander al Gael Tunnel
+* Ottieni il Unalloyed Gold Needle
+* Parla più volte con Gowry e Millicent
+* Parla con Alexander e Blaidd al Redmane Castle
 * Sconfiggi Radahn
+* Parla con Alexander e Blaidd nell'arena di Radahn
+# Liurnia of the Lakes West
+* Parla di Blaidd con Iji
+# Limgrave South
+* Vai alla Forlorn Hound Evergoal e decidi se liberare o meno Blaidd
+# Liurnia of the Lakes West
+* Parla nuovamente di Blaidd con Iji
 # Nokron, Eternal City e Siofra Aqueduct
 * Consegna il Twinned Set al gemello di D
 * Ottieni il tesoro di Nokron
