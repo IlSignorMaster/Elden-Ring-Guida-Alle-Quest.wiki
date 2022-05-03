@@ -5,6 +5,8 @@ I confini delle regioni dell'Interregno puoi trovarle [qui](https://eldenring.wi
 * Stormhill
 * Dragonbarrow
 * Ainsel River Underground
+
+_**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi per completare la quest di Seluvis sono evidenziati nello stesso modo di questo avvertimento**_
 # Limgrave West
 * Parla con Varre
 * Inizia la quest di Boc
@@ -88,10 +90,19 @@ I confini delle regioni dell'Interregno puoi trovarle [qui](https://eldenring.wi
 * Parla con Rogier
 # Liurnia of the Lakes West
 * Diventa cavaliere di Ranni
-* Parla con Seluvis e ottieni la Seluvis's Potion (ATTENZIONE: proseguire nella quest di Seluvis potrebbe interrompere la quest di Ranni. Per poter continuare la quest di Ranni dopo aver concluso la quest di Seluvis, basta chiedere l'assoluzione alla Church of Vows)
-* Trova la stanza segreta di Seluvis nascosta da un pavimento illusorio nelle rovine tra Ranni's Rise e Renna's Rise e trova il manichino di Sellen nascosto dietro una parete illusoria
-* Parla con Seluvis e acquista un manichino
-* Parla di nuovo con Seluvis
+* _**Parla con Seluvis e ottieni la Seluvis's Potion (ATTENZIONE: proseguire nella quest di Seluvis potrebbe interrompere la quest di Ranni. Per poter continuare la quest di Ranni dopo aver concluso la quest di Seluvis, basta chiedere l'assoluzione alla Church of Vows)**_
+* _**Trova la stanza segreta di Seluvis nascosta da un pavimento illusorio nelle rovine tra Ranni's Rise e Renna's Rise e trova il manichino di Sellen nascosto dietro una parete illusoria**_
+* _**Parla con Seluvis e acquista tutte le magie e i manichini**_
+* _**Parla di nuovo con Seluvis**_
+* _**Visita Altus Plateau**_
+# _**Altus Plateau**_
+* _**Ottieni la Amber Starlight (Pidia vende la Weathered Map che indica in quale porzione di mappa si trova)**_
+# _**Liurnia of the Lakes West**_
+* _**Consegna la Amber Starlight a Seluvis**_
+* _**Ricarica l'area e ottieni la Amber Draught**_
+* _**Somministra la Amber Daught a Ranni**_
+* _**Parla con Ranni**_
+* _**Torna alla Seluvis's Rise e ottieni il suo set dal suo cadavere**_
 # Limgrave East
 * Parla con Sellen e ottieni informazioni su Radahn
 # Rundtable Hold
@@ -116,18 +127,38 @@ I confini delle regioni dell'Interregno puoi trovarle [qui](https://eldenring.wi
 * Parla nuovamente di Blaidd con Iji
 # Nokron, Eternal City e Siofra Aqueduct
 * Consegna il Twinned Set al gemello di D
-* Ottieni il tesoro di Nokron
+* Ottieni la Fingerslayer Blade
 # Liurnia West
-* Torna da Ranni
-* Aiuta Alexander
+* Torna da Ranni, consegnale la Fingerslayer Blade e ottieni la Carian Inverted Statue
+* Utilizza la Carian Inverted Statue nella Carian Study Hall ed esplora la zona
 * Ottieni il Cursemark of Death
+* Aiuta Alexander
 # Deeproot Depths
-* Concludi la quest di Fia
+* Sconfiggi i Fia's Champions
+* Parla con Fia e consegnale il Cursemark of Death
+* Ricarica l'area ed entra nel sogno di Godwyn
+* Ottieni la Mending Rune of the Death-Prince
+* Ricarica l'area e raccogli il set di Fia dal suo cadavere
+* Uccidi il gemello di D o ricarica l'area per ottenere il Twinned Set e la Inseparable Sword
 # Lake of Rot e Nokstella, Eternal City
 * Ottieni Miniature Ranni e interagiscici alla grazia
+* Sconfiggi Baleful Shadow e ottieni la Discarded Palace Key
+# Raya Lucaria Academy
+* Vai alla grazia Raya Lucaria Grand Library e ottieni il contenuto del forziere
+# Deeproot Depths
+* Sconfiggi Astel e prendi l'ascensore al Deep Ainsel Well
+# Liurnia of the Lakes South
+* Dopo essere salito con l'ascensore raggiungi la Cathedral of Manus Celes
+* Scendi nel buco all'interno della cattedrale e interagisci con Ranni
+# Liurnia of the Lakes West
+* Vai alla Ranni's Rise e sconfiggi Blaidd
+* Parla con Iji e ricarica l'area per ottenere il suo elmo e la sua Bell Bearing
 # Altus Plateau
-* Parla con Millicent
-* Parla con Boc
+ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà di portarti a Volcano Manor. Non bisogna parlare con lei qui)
+* Riposa alla prima grazia e parla con Corhyn a Roundtable Hold
+* Parla con Millicent (se non trovi Millicent potrebbe essere alla Gowry's Shack a Caelid)
+* Ottieni la Valkyrie's Prosthesis al Shaded Castle e consegnala a Millicent (dopo averlo fatto si sblocca un nuovo dialogo e un nuovo incantesimo da Gowry)
+* Parla con Boc alla grazia Altus Highway Junction
 * Parla con Corhyn
 * Incontra Goldmask e riferisci a Corhyn
 # Mt Gelmir
