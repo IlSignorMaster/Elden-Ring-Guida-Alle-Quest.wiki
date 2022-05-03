@@ -168,4 +168,7 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 ### NPC influenzati dalla quest: [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis), [Witch-Hunter Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren)
 ### Azioni che non permettono di concludere la quest: Uccidere Sellen
 * Trova Sellen alle [Waypoint Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=707&code=mapA) a Limgrave e accetta di diventare suo studente
-* Vai a
+* Vai al Heremit Village al Mt. Gelmir e interagisci con [Sorcerer Azur](https://eldenring.wiki.fextralife.com/Interactive+map?id=2304&code=mapA) per ottenere la Comet Azur
+* Torna da Sellen e mostrale la Comet Azur
+* Accetta la sua richiesta
+* Vai al Sellia Hideway e interagisci con [Master Lusat](https://eldenring.wiki.fextralife.com/Interactive+map?id=8187&code=mapA)
