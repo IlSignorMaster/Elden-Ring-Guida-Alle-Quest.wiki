@@ -1,4 +1,4 @@
-In questa sezione sono riportate le aree da visitare per proseguire nelle quest degli NPC, divise per regione
+In questa sezione sono riportate le posizioni degli NPC nelle varie regioni
 # Limgrave
 ### White Face Varre
 * [Grazia The First Step](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA)
@@ -159,91 +159,70 @@ In questa sezione sono riportate le aree da visitare per proseguire nelle quest 
 * [Redmane Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6121&code=mapA)
 * [Gael Tunnel](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2907&code=mapA)
 ### Millicent
-* Church of the Plague
-* Gowry’s shack
+* [Church of the Plague](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3269&code=mapA)
+* [Gowry’s shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6120&code=mapA)
 ### Great Jar
-* Arrivare a Caelid dal Siofra River
+* [Arriva a Caelid dal Siofra River](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6118&code=mapA)
 ### Blaidd
-* Redmane Castle
-* Grazia Chamber Outside the Plaza
+* [Redmane Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6138&code=mapA)
 ### Witch-Hunter Jerren
-* Redmane castle
+* [Redmane castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6459&code=mapA)
 ### Patches
-* Evocazione contro Radahn
+* Evocazione contro [Radahn](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2362&code=mapA)
 # Mt. Gelmir
 ### Knight Berhnal
-* Volcano Manor
+* [Volcano Manor](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3216&code=mapA)
 ### Iron Fist Alexander
-* Seethewater Terminus
+* [Dalla grazia Seethewater Terminus verso la Magma Wyrm nella pozza di lava al Mt. Gelmir](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5417&code=mapA)
 ### Millicent
-* Evocazione contro Magma Wyrm Maker
-* Volcano Manor
+* Evocazione contro [Magma Wyrm Maker](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1751&code=mapA)
 ### Patches
-* Volcano Manor
-* Shaded Castle
+* [Volcano Manor](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3539&code=mapA)
+* [Shaded Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8844&code=mapA)
 ### Rya
-* Grazia Erdtree Gazing Hill
-* Volcano Manor
+* [Grazia Erdtree Gazing Hill](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6264&code=mapA)
+* [Volcano Manor](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3215&code=mapA)
 ### Sorceress Sellen
-* Witchbane Ruins
+* [Witchbane Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2916&code=mapA)
 ### Tanith
-* Volcano Manor
+* [Volcano Manor](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1235&code=mapA)
 ### Great Horned Tragoth
-* Evocazione contro Magma Wyrm Maker
+* Evocazione contro [Magma Wyrm Maker](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1751&code=mapA)
 ### Blackguard
-* Evocazione contro Magma Wyrm Maker
+* Evocazione contro [Magma Wyrm Maker](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1751&code=mapA)
 ### Diallos
-* Volcano Manor
+* [Volcano Manor](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8906&code=mapA)
 # Mountaintops of the Giants
 ### Brother Corhyn
-* A sud delle Stargazer’s Ruins
-* Grazia Capital of Ash
+* [A sud delle Stargazer’s Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6136&code=mapA)
 ### Goldmask
-* A sud delle Stargazer’s Ruins
+* [A sud delle Stargazer’s Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6136&code=mapA)
 ### Millicent
-* Grazia Ancient Snow Valley Ruins
+* [Grazia Ancient Snow Valley Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8848&code=mapA)
 ### Shabriri
-* Zabor Ruins
-### Jar-Bairn
-* Jarburg
+* [Zabor Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3266&code=mapA)
 ### Diallos
-* Jarburg
-### Patches
-* Shaded Castle
+* [Jarburg](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7021&code=mapA)
 ### Latenna
-* Castle Sol
-* Haligtree Medallion
-* Evocazione contro Apostate Derelict
-### Bloody Finger Hunter Yura
-* Grazia Zamor Ruins
-### Knight Bernahl
-* Crumbling Farum Azula
+* [Evocazione al Apostate Derelict](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2990&code=mapA)
 # Ainsel River Main e Nokron
-### Blaidd
-* Forlorn Hound Evergael
 ### Miniature Ranni
-* Grazia Nokstella
+* Intergisci con la bambola alla grazia [Nokstella, Eternal City](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2704&code=mapB)
 # Deeproot Depths
 ### D, Beholder of Death (gemello di D)
-* Siofra Aqueduct
+* [Siofra Aqueduct](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6137&code=mapB)
 ### Fia
-* Grazia Across the Roots
-# Consecrated Snowfield
+* [Grazia Across the Roots](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8842&code=mapB)
+# Miquella's Haligtree
 ### Millicent
-* Grazia Prayer Room
-### Latenna
-* Apostate Derelict
+* [Grazia Prayer Room](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8847&code=mapA)
 # Crumbling Farum Azula
 ### Iron Fist Alexander
-* Grazia Dragon Temple Altar
+* [Grazia Dragon Temple Altar](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7803&code=mapA)
 ### Knight Bernahl
-* Grazia Great Bridge
-### Jar Bairn
-* Jarburg
-### Diallos
-* Jarburg
+* [Vicino alla grazia Beside Great Bridge](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4505&code=mapA) (invasione)
 # City of Ash
 ### Brother Corhyn
-* Statua Lancia a Spirale
+* [Statua Lancia a Spirale](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7716&code=mapC)
 ### Goldmask
-* Erdtree Sanctuary
+* [Erdtree Sanctuary](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7657&code=mapC)
