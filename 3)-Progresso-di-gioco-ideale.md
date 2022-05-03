@@ -1,6 +1,6 @@
 In questa sezione è riportato l'ordine di esplorazione ideale delle regioni dell'Interregno per completare tutte le quest
 
-I confini delle regioni dell'Interregno puoi trovarle [qui](https://eldenring.wiki.fextralife.com/file/Elden-Ring/game_progress_route_map_elden_ring_wiki_guide_2560px.jpg?v=1648007543931)
+I confini delle regioni dell'Interregno puoi trovarli [qui](https://eldenring.wiki.fextralife.com/file/Elden-Ring/game_progress_route_map_elden_ring_wiki_guide_2560px.jpg?v=1648007543931)
 # Regioni che non presentano eventi di quest
 * Stormhill
 * Dragonbarrow
