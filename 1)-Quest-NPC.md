@@ -167,4 +167,5 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 # [Soceress Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen) 
 ### NPC influenzati dalla quest: [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis), [Witch-Hunter Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren)
 ### Azioni che non permettono di concludere la quest: Uccidere Sellen
-* 
+* Trova Sellen alle [Waypoint Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=707&code=mapA) a Limgrave e accetta di diventare suo studente
+* Vai a
