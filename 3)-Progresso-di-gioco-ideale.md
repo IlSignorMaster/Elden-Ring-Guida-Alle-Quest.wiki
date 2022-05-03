@@ -22,7 +22,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Parla con Yura (ATTENZIONE: nel caso che sia Agheel che Nerijus siano stati sconfitti, Yura non si troverà più a Limgrave)
 # Limgrave East e Mistwood
 * Parla con Kenneth Haight
-* Incontra Blaidd (torna da Kalé per il gesto)
+* Incontra Blaidd (torna da Kalé per ottenere il gesto)
 * Libera Fort Haight e torna da Kenneth Haight
 * Torna a Fort Haight
 * Ottieni la prima radice mortale a Summonwater
