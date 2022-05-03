@@ -1,4 +1,5 @@
-in questa sezione è riportato l'ordine di esplorazione ideale delle regioni dell'Interregno per completare tutte le quest
+In questa sezione è riportato l'ordine di esplorazione ideale delle regioni dell'Interregno per completare tutte le quest
+
 I confini delle regioni dell'Interregno puoi trovarle [qui](https://eldenring.wiki.fextralife.com/file/Elden-Ring/game_progress_route_map_elden_ring_wiki_guide_2560px.jpg?v=1648007543931)
 # Limgrave West
 * Parla con Varre
