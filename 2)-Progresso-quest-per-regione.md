@@ -1,37 +1,37 @@
-In questa sezione sono riportati gli NPC e le aree interessati quando si esplora una regione
+In questa sezione sono riportate le aree da visitare per proseguire nelle quest degli NPC, divise per regione
 # Limgrave
 ### White Face Varre
-* First Step Grace
+* [Grazia The First Step](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA)
 * Roundtable Hold
 ### Renna 
-* Church of Elleh
+* [Church of Elleh](https://eldenring.wiki.fextralife.com/Interactive+Map?id=465&code=mapA)
 ### Roderika
-* Stormhill Shack
+* [Stormhill Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=536&code=mapA)
 * Roundtable Hold
-* Boc the Seamster 
-*South of Agheel Lake North Site of Grace
-*Coastal Cave
+### Boc the Seamster 
+* [A sud della grazia Agheel Lake North](https://eldenring.wiki.fextralife.com/Interactive+Map?id=367&code=mapA)
+* [Coastal Cave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=373&code=mapA)
 ### D, Hunter of the Dead
-* North-East Limgrave near Saintsbridge: Skippable
-* Summonwater Village: Skippable
+* [North-East Limgrave vicino alla grazia Saintsbridge](https://eldenring.wiki.fextralife.com/Interactive+Map?id=962&code=mapA) (OPZIONALE)
+* [Summonwater Village](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8834&code=mapA) (OPZIONALE)
 ### Bloody Finger Hunter Yura 
-* South-East part of the Lake in Limgrave
-* North part of the Lake in Limgrave. Up the stream
+* South-East part of the Lake a Limgrave
+* North part of the Lake a Limgrave
 * Murkwater Cave
 ### Sorceress Sellen 
 * Waypoint Ruins
 ### Patches 
 * Murkwater Cave
 ### Iron Fist Alexander
-* Cliff above/near the Saintsbridge Site of Grace: Skippable
+* Vicino alla grazia Saintsbridge (OPZIONALE)
 ### Blaidd 
-* Mistwood Ruins: Skippable
-* Forlorn Hound Evergaol: Optional summon for Forlorn Hound Evergael
+* Mistwood Ruins (OPZIONALE)
+* Forlorn Hound Evergaol (evocazione)
 ### Kenneth Haight
-* Ruin on the Path from Limgrave going to Mistwood
+* Rovine sulla strada che va da Limgrave a Mistwood
 * Fort Haight
 ### Bernahl
-* Warmaster's Shack: Skippable
+* Warmaster's Shack (OPZIONALE)
 ### Gurranq, Beast Clergyman
 * Bestial Sanctum
 ### Merchant Kale
@@ -45,20 +45,20 @@ In questa sezione sono riportati gli NPC e le aree interessati quando si esplora
 * Castle Morne
 # Stormveil Castle
 ### Sorcerer Rogier
-* Stormveil Castle: Skippable
-* After beating Godrick, talk to them in the Roundtable Hold
+* Stormveil Castle (OPZIONALE)
+* Roundtable Hold dopo aver sconfitto Godrick
 ### Roderika
 * Stormveil Castle 
-* After beating Godrick, talk to them in the Roundtable Hold
+* Roundtable Hold dopo aver sconfitto Godrick
 ### Nepheli Loux
-* From the Secluded Cell Grace move towards the main gate, past the troll and into a side room. Stormveil Castle
-* Summon her for the fight against Godrick
+* Stormveil Castle
+* Stormveil Castle (evocazione)
 ### Gatekeeper Gostoc
-* Stormveil Castle: Skippable
+* Stormveil Castle (OPZIONALE)
 ### D, Hunter of the Dead
-* After beating Godrick, talk to them in the Roundtable Hold
+* Roundtable Hold, dopo aver sconfitto Godrick
 ### Smithing Master Hewg
-* After beating Godrick, talk to them in the Roundtable Hold
+* Roundtable Hold, dopo aver sconfitto Godrick
 ### Enia
 * Rountable Hold 
 ### Edgar
@@ -67,57 +67,60 @@ In questa sezione sono riportati gli NPC e le aree interessati quando si esplora
 * Gate Town Bridge
 # Liurnia of the Lakes
 ### Boc the Seamster
-* Church of Vows, quest item needed is here.
-* Lake-Facing Cliffs Site of Grace
-* East Raya Lucaria Gate Site of Grace
+* Church of Vows (Gold Sewing Needle)
+* Grazia Lake-Facing Cliffs
+* Grazia East Raya Lucaria Gate
 ### Hyetta 
-* Lake-Facing Cliffs Site of Grace (Only appear if Irna's Quest is completed)
+* Grazia Lake-Facing Cliffs (Appare solo se hai concluso la quest di Irina)
 * Purified Ruins
 * Bellum Church
-* Gate Town Bridge Grace of Site
+* Grazia Gate Town Bridge
 ### Thops
 * Church of Irith
 * Raya Lucaria Academy
 ### Patches 
-* Scenic Isle: Skippable, close to the Laskyar Ruins Grace
+* Scenic Isle (OPZIONALE)
 ### Rya
-* Scenic Isle, close to the Laskyar Ruins Grace
+* Scenic Isle vicino alle Laskyar Ruins
 ### Blackguard Big Boggart
 * Boilprawn Shack
 ### White-Faced Varre 
 * Rose Church
 ### Edgar
 * Jar Bairn
-* Jarburg, South of the Carian Study Hall
+* Jarburg a sud della Carian Study Hall
 ### Diallos
-* Academy Gate Town Site of Grace
+* Grazia Academy Gate Town
 * Roundtable Hold
 ### Bloody Finger Hunter Yura
-* Main Academy Gate Site of Grace, 
+* Grazia Main Academy Gate 
 ### Smithing Master Iji
+* Grazia Road to the Manor
 ### Seluvis
 * Seluvis's Rise
 ### Ranni The Witch
 * Caria Manor
 ### Nepheli Loux 
 * Village of the Albinaurics
-* Summon Nepheli in the fight against the OmenKiller.
+* Village of the Albinaurics (evocazione)
 * Roundtable Hold
 ### Pidia, Carian Servant
+* Caria Manor
 ### Boc the Seamster
-* Lake-Facing Cliffs Site of Grace.
+* Grazia Lake-Facing Cliffs
 ### Albus
 * Village of the Albinaurics
 ### Latenna
 * Slumbering Wolf’s Shack
-* West of the Laskar Ruins and there would be cave visible from the cliff.
+* A ovest delle Laskar Ruins
 ### Miriel
 * Church of vows
-### D, Hunter of t with the Secret boss in the Black Knife Catacombs
+### D, Hunter of the Dead 
+* Black Knife Catacombs (evocazione)
 ### Festering Fingerprint Vyke
 * Church of Inhibition
 ### Iron Fist Alexander
-* South of Carian Study Hall
+* A sud della Carian Study Hall
 ### Sorcerer Rogier
 * Roundtable Hold
 # Siofra River
@@ -125,30 +128,31 @@ In questa sezione sono riportati gli NPC e le aree interessati quando si esplora
 * Siofra River
 # Altus Plateau
 ### Blackguard Big Boggart
-* North area of the Outer moat of Leyndell
+* A nord del fossato esterno di Leyndell
 ### Boc the Seamster
-* East Capital Rampart Site of Grace
+* Grazia East Capital Rampart
 ### Brother Corhyn
-* North of the Altus Highway Junction Grace
-* Near the West Capital Rampart
+* A nord della grazia Altus Highway Junction
+* Vicino alla grazia West Capital Rampart
 ### Dung Eater
 * Roundtable Hold
 ### Millicent
-* Erdtree Gazing Hill* Windmill Heights Grace
+* Erdtree Gazing Hill
+* Grazia Windmill Heights
 ### Sorceress Sellen
 * Witchbane Ruins
 * Raya Lucaria Academy
 ### Primeval Sorcerer Azur
 * Hermit Village
 ### Iron Fist Alexander
-* Seethewater Terminus Site of Grace
+* Grazia Seethewater Terminus
 ### Goldmask
-* Portal near the Forest Spanning Greatbridge Site of Grace
-* Near the West Capital Rampart
+* Portale vicino alla grazia Forest Spanning Greatbridge
+* Vicino alla grazai West Capital Rampart
 ### Yura
 * Second Church of Marika
 ### Melina
-* Can be summoned against Morgott
+* Evocazione contro Morgott
 ### Nepheli
 * Throne room
 ### Hyetta
@@ -158,53 +162,53 @@ In questa sezione sono riportati gli NPC e le aree interessati quando si esplora
 * Gowry’s shack
 ### Iron Fist Alexander
 * Redmane Castle
-* South of the Carian Study Hall, in Liurnia East.
+* A sud della Carian Study Hall a Liurnia East
 * Gael Tunnel
-* Chamber Outside the Plaza Site of Grace
+* Grazia Chamber Outside the Plaza
 ### Millicent
 * Church of the Plague
 * Gowry’s shack
 ### Great Jar
-* Entering Caelid from Siofra River you will encounter Great Jar
+* Arrivare a Caelid dal Siofra River
 ### Blaidd
 * Redmane Castle
-* Chamber Outside the Plaza Site of Grace
+* Grazia Chamber Outside the Plaza
 ### Witch-Hunter Jerren
 * Redmane castle
 ### Patches
-* Can be summoned with the fight against Radahn
+* Evocazione contro Radahn
 # Mt. Gelmir
 ### Knight Berhnal
 * Volcano Manor
 ### Iron Fist Alexander
 * Seethewater Terminus
 ### Millicent
-* Can be summoned for the fight against Magma Wyrm Maker
+* Evocazione contro Magma Wyrm Maker
 * Volcano Manor
 ### Patches
 * Volcano Manor
 * Shaded Castle
 ### Rya
-* Erdtree Gazing Hill Site of Grace
+* Grazia Erdtree Gazing Hill
 * Volcano Manor
 ### Sorceress Sellen
 * Witchbane Ruins
 ### Tanith
 * Volcano Manor
 ### Great Horned Tragoth
-* Can be summoned for the fight against Magma Wyrm Maker
+* Evocazione contro Magma Wyrm Maker
 ### Blackguard
-* Can be summoned for the fight against Magma Wyrm Maker
+* Evocazione contro Magma Wyrm Maker
 ### Diallos
-* Volcano Manor Drawing Room
+* Volcano Manor
 # Mountaintops of the Giants
 ### Brother Corhyn
-* South of the Stargazer’s Ruins
-* Capital of Ash Grace
+* A sud delle Stargazer’s Ruins
+* Grazia Capital of Ash
 ### Goldmask
-* South of the Stargazer’s Ruins
+* A sud delle Stargazer’s Ruins
 ### Millicent
-* Ancient Snow Valley Ruins Site of Grace
+* Grazia Ancient Snow Valley Ruins
 ### Shabriri
 * Zabor Ruins
 ### Jar-Bairn
@@ -216,36 +220,37 @@ In questa sezione sono riportati gli NPC e le aree interessati quando si esplora
 ### Latenna
 * Castle Sol
 * Haligtree Medallion
-* Summon her ashes at the Apostate Derelict
+* Evocazione contro Apostate Derelict
 ### Bloody Finger Hunter Yura
-* Zamor Ruins Site of Grace
+* Grazia Zamor Ruins
 ### Knight Bernahl
 * Crumbling Farum Azula
 # Ainsel River Main e Nokron
 ### Blaidd
 * Forlorn Hound Evergael
 ### Miniature Ranni
-* Nokstella Site of Grace
+* Grazia Nokstella
 # Deeproot Depths
-### D's Twin Brother
+### D, Beholder of Death (gemello di D)
+* Siofra Aqueduct
 ### Fia
+* Grazia Across the Roots
 # Consecrated Snowfield
 ### Millicent
-* Prayer Room Site of Grace
+* Grazia Prayer Room
 ### Latenna
 * Apostate Derelict
 # Crumbling Farum Azula
 ### Iron Fist Alexander
-* Dragon Temple Altar Site of Grace
+* Grazia Dragon Temple Altar
 ### Knight Bernahl
-* Great Bridge Site of Grace
-* Great Bridge Site of Grace
+* Grazia Great Bridge
 ### Jar Bairn
 * Jarburg
 ### Diallos
 * Jarburg
 # City of Ash
 ### Brother Corhyn
-* Spiral Spear statue
+* Statua Lancia a Spirale
 ### Goldmask
 * Erdtree Sanctuary
