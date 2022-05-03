@@ -194,6 +194,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Uccidi Rykard
 * Parla con Tanith a Volcano Manor
 * Torna nell'arena di Rykard e uccidi Tanith e sopravvivi all'invasione
+* Tova Sorcerer Azur e ottieni la Comet Azur
 # Liurnia of the Lakes East
 * Vai a Jarburg e parla con Jar Bairn
 * Parla con Diallos
