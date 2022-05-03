@@ -19,7 +19,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Parla con D
 * Vai verso Murkwater Cave (ATTENZIONE: all'entrata del dungeon verrai invaso da Nerijus e Yura arriverà in tuo soccorso. È fondamentale che Yura sopravviva all'invasione)
 * Esplora Murkwater Cave e incontra Patches
-* Parla con Yura
+* Parla con Yura (ATTENZIONE: nel caso sia Agheel che Nerijus siano stati sconfitti, Yura non si troverà più a Limgrave)
 # Limgrave East e Mistwood
 * Parla con Kenneth Haight
 * Incontra Blaidd (torna da Kalé per il gesto)
