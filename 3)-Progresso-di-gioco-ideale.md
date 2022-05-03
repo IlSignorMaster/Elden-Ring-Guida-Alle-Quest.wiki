@@ -7,7 +7,7 @@ I confini delle regioni dell'Interregno puoi trovarle [qui](https://eldenring.wi
 * Ainsel River Underground
 * Forbidden Lands
 
-_**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi per completare la quest di Seluvis sono evidenziati nello stesso modo di questo avviso**_
+_**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi per completare la quest di Seluvis sono evidenziati allo stesso modo di questo avviso**_
 # Limgrave West
 * Parla con Varre
 * Inizia la quest di Boc
