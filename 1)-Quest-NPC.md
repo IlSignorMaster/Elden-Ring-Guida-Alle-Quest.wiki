@@ -143,3 +143,27 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Parla con [Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji)
 * Parla con Blaidd al [Siofra River](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2799&code=mapB) (OPZIONALE)
 * Torna alle [Mistwood Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4258&code=mapA) dove troverai un messaggio lasciato da Blaidd
+* Libera Blaidd dalla [Forlorn Hound Evergaol](https://eldenring.wiki.fextralife.com/Interactive+Map?id=766&code=mapA)
+* Parla con [Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji)
+* Dopo aver completato la quest di [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch) torna alla [Ranni's Rise](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1802&code=mapA) e sconfiggi Blaidd
+# [Fia](https://eldenring.wiki.fextralife.com/Fia)
+### NPC influenzati dalla quest: [Sorcerer Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier) [D, Hunter of the Dead](https://eldenring.wiki.fextralife.com/D,+Hunter+of+the+Dead), [D, Beholder of Death](https://eldenring.wiki.fextralife.com/D's+Twin+Brother)
+### Azioni che non permettono di concludere la quest: Uccidere Fia
+* Parla con Fia dopo aver sconfitto [Godrick](https://eldenring.wiki.fextralife.com/Godrick+the+Grafted) (per parlare con Fia è necessario farsi stringere a lei)
+* Ottieni il Black Knifeprint dalle [Black Knife Catacombs](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1595&code=mapA)
+* Consegna il Black Knifeprint a [Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier) e torna a parlare con Fia
+* Ricarica l'area e parla con [Sorcerer Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier)
+* Raggiungi Altus Plateau e attiva il [Grand Lift of Dectus](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2361&code=mapA)
+* Parla con Fia. Otterrai il Weathered Dagger
+* Consegna il Weathered Dagger a D e ricarica l'area
+* Parla con Fia nella stanza appena aperta nell'ala destra del Roundtable Hold.
+* Vai alle Deeproot Depths e sconfiggi i Fia's Champions
+* Parla con Fia e fatti stringere a lei
+* Consegnale il Cursemark of Death ottenibile nella quest di [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+* Parla con Fia e ricarica l'area
+* Entra nel sogno di Godwyn attraverso Fia
+* Sconfiggi Lichdragon Fortissax
+* Ottieni il set di Fia dal suo cadavere
+# [Soceress Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen) 
+### NPC influenzati dalla quest: [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis), [Witch-Hunter Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren)
+### Azioni che non permettono di concludere la quest: Uccidere Sellen
