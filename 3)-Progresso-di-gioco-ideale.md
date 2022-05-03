@@ -59,8 +59,8 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Trova Latenna
 * Trova Diallos
 # Raya Lucaria Academy
-* Ottieni la seconda Academy Glinstone Key e consegnala a Thops
-* Consegna la chiave e torna all'Accademia per raccogliere il loot dal cadavere di Thops
+* Ottieni la seconda Academy Glinstone Key
+* Consegna la chiave a Thops e torna all'Accademia per raccogliere i drop dal cadavere di Thops
 # Liurnia of the Lakes East
 * Ottieni la seconda Shabriri Grape
 * Trova Hyetta e consegale la Shabriri Grape
