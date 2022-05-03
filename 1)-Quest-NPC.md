@@ -172,3 +172,37 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Torna da Sellen e mostrale la Comet Azur
 * Accetta la sua richiesta
 * Vai al Sellia Hideway e interagisci con [Master Lusat](https://eldenring.wiki.fextralife.com/Interactive+map?id=8187&code=mapA)
+* Sconfiggi [Radahn](https://eldenring.wiki.fextralife.com/Starscourge+Radahn)
+* Parla con Jerren al [redmane Castle](https://eldenring.wiki.fextralife.com/Interactive+map?id=6459&code=mapA)
+* Parla con Sellen
+* Interagisci con il corpo di Sellen alle [Witchbane Ruins](https://eldenring.wiki.fextralife.com/Interactive+map?id=2916&code=mapA) e ottieni la Primveil Glinstone
+* Ricarica l'area e parla con Jerren
+* Vai a Three Sisters e trova la stanza segreta di [Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis) nascosta dietro un pavimento illusorio nelle [rovine](https://eldenring.wiki.fextralife.com/Interactive+map?id=8839&code=mapA) tra la Ranni's Rise e la Renna's Rise
+* Interagisci con il [manichino di Sellen](https://eldenring.wiki.fextralife.com/Interactive+map?id=2914&code=mapA) nascosto dietro una parete illusoria
+* Se non l'hai ancora fatto, sconfiggi [Rennala](https://eldenring.wiki.fextralife.com/Rennala,+Queen+of+the+Full+Moon+(NPC))
+* Vai a [Raya Lucaria Grand Library](https://eldenring.wiki.fextralife.com/Interactive+map?id=5846&code=mapA)
+* Troverai due simboli di evocazione:
+  * Se scegli di aiutare Sellen:
+    * Parla con lei. Otterrai il Glinstone Kris e Sellen potrà insegnarti una nuova magia
+    * Ricarica l'area e raccogli la Witch Glinstone Crown
+    * Torna da [Sorcerer Azur](https://eldenring.wiki.fextralife.com/Interactive+map?id=2304&code=mapA) e [Master Lusat](https://eldenring.wiki.fextralife.com/Interactive+map?id=8187&code=mapA) per ricevere il loro set
+  * Se scegli di aiutare [Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren):
+    * Parla con [Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren) dove hai trovato i simboli di evocazione e per ottenere una Ancient Dragon Smithing Stone
+    * Puoi uccidere [Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren) per ottenere il suo set
+    * Non puoi ottenere i set di [Sorcerer Azur](https://eldenring.wiki.fextralife.com/Interactive+map?id=2304&code=mapA) e [Master Lusat](https://eldenring.wiki.fextralife.com/Interactive+map?id=8187&code=mapA)
+# [Gowry](https://eldenring.wiki.fextralife.com/Gowry)
+### NPC influenzati dalla quest: [Millicent](https://eldenring.wiki.fextralife.com/Millicent)
+### Azioni che non permettono di concludere la quest: Uccidere Gowry
+* Parla a Gowry alla [Gowry's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3188&code=mapA)
+* Sconfiggi [Commander O'Neil](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1560&code=mapA)
+* Porta il Unalloyed Gold Needle a Gowry
+* Porta il Unalloyed Gold Needle a [Millicent](https://eldenring.wiki.fextralife.com/Millicent) alla [Church of the Plague](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3269&code=mapA) e ricarica l'area
+* Parla con [Millicent](https://eldenring.wiki.fextralife.com/Millicent) e ricarica nuovamente l'area
+* Vai alla [Gowry's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6120&code=mapA) e parla con [Millicent](https://eldenring.wiki.fextralife.com/Millicent)
+* Ricarica l'area e parla con Gowry
+* Completa la quest di [Millicent](https://eldenring.wiki.fextralife.com/Millicent) e torna da Gowry:
+  * Se aiuti [Millicent](https://eldenring.wiki.fextralife.com/Millicent), Gowry si lamenterà della sua scelta di rimuovere il Unalloy Gold Needle. Puoi uccidelo per ottenere il Flock's Canvas Talisman e la Gowry's Bell Bearing
+  * Se sconfiggi [Millicent](https://eldenring.wiki.fextralife.com/Millicent), potrai raccogliere il Flock's Canvas Talisman e la Gowry's Bell Bearing dal cadavere di Gowry
+# [Brother Corhyn](https://eldenring.wiki.fextralife.com/Brother+Corhyn)
+### NPC influenzati dalla quest: [Goldmask](https://eldenring.wiki.fextralife.com/Goldmask)
+### Azioni che non permettono di concludere la quest: Uccidere Corhyn, sconfiggere [Maliketh](https://eldenring.wiki.fextralife.com/Maliketh,+the+Black+Blade) prima che Corhyn abbia raggiunto le [Stargazers Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3405&code=mapA)
