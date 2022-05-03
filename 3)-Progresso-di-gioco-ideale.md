@@ -33,6 +33,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Vai alla Forlorn Hound Evergaol
 * Parla con Irina
 * Completa Castle Morne e consegna la Grafted Blade Greatsword a Edgar
+* Torna da Irina
 # Roundtable Hold
 * Parla con tutti gli NPC
 # Stormveil Castle
