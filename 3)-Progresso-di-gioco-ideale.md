@@ -5,6 +5,7 @@ I confini delle regioni dell'Interregno puoi trovarle [qui](https://eldenring.wi
 * Stormhill
 * Dragonbarrow
 * Ainsel River Underground
+* Forbidden Lands
 
 _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi per completare la quest di Seluvis sono evidenziati nello stesso modo di questo avvertimento**_
 # Limgrave West
@@ -26,7 +27,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Torna a Fort Haight
 * Ottieni la prima radice mortale a Summonwater
 * Ottieni la posizione del teletrasporto da D
-* Teletrasportati al Bestial Sanctum
+* Teletrasportati al Bestial Sanctum (Gurranq richiede nove radici mortali per completare la sua quest)
 # Limgrave South e Weeping Peninsula
 * Parla con Yura
 * Vai alla Forlorn Hound Evergaol
@@ -169,6 +170,8 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Millicent
 * Trova Goldmask e riferisci a Corhyn
 * Torna dove hai trovato Goldmask e parla con Corhyn
+* Roundtable Hold
+* Parla con il Dung Eater
 # Mt Gelmir
 * Parla con Alexander
 * Segui le pietre luminose per iniziare la quest di Patches
@@ -188,6 +191,9 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Diallos a Volcano Manor
 * Vai allo Shaded Castle e parla con Patches
 * Consegna le Dancer Castanets a Tanith
+* Uccidi Rykard
+* Parla con Tanith a Volcano Manor
+* Torna nell'arena di Rykard e uccidi Tanith e sopravvivi all'invasione
 # Liurnia of the Lakes East
 * Vai a Jarburg e parla con Jar Bairn
 * Parla con Diallos
@@ -208,17 +214,57 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Troverai due simboli di evocazione:
   * Se decidi di aiutare Sellen, parla con lei e ricarica l'area
   * Se decidi di aiutare Jerren, ricarica l'area e parla con lui
+# Subterranean Shunning-Grounds
+* Trova il corpo del Dung Eater
+# Roundtable Hold
+* Parla con il Dung Eater
 # Leyndell, Royal Capital
 * Trova Boggart
-# Forbidden Lands
-* Libera esplorazione
+* Verrai invaso dal Dung Eater
+* Parla con Boc e usa davanti a lui la Pratting Plate: "You're Beautiful"
+* Parla di nuovo con Boc
+* Trova Corhyn e Goldmask
+* Sconfiggi Morgott
+# Stormveil Castle
+* Vai alla Throne Room e parla con Nepheli Loux, Kenneth Haight e Gostoc
 # Mountaintops of the Giants
 * Parla con Shabriri
 * Parla con Corhyn
+* Sconfiggi il Fire Giant ma non proseguire verso la fornace
 # Consecrated Snowfield
-* 
+* Vai all'Apostate Derelict ed evoca Latenna
 # Mohgwyn Palace
+* Usa il Pureblood Knight's Medal ricevuto da Varre per arrivare al Mohgwyn Palace
+* Invadi Varre
 # Miquella's Haligtree
+* Parla con Millicent
+* Più avanti troverai due simboli di evocazione:
+  * Se scegli di aiutare Millicent, parla con lei e ricarica l'area per ricevere il Rotten Winged Sword Insignia e il Unalloyed Gold Needle
+  * Se scegli di invaderla otterrai Millicent's Prosthesis
+* Usa il Unalloyed Gold Needle sul bocciolo di marcescenza nell'arena di Malenia per ricevere il Miquella's Needle
+# Subterranean Shunning-Grounds
+* Torna dove hai trovato il corpo del Dung Eater e consegnagli cinque Seedbed Curse
+* Ricarica l'area per ottenere il suo set
 # Crumbling Farum Azula
+* Accetta la sfida di Alexander
+* Sconfiggi Bernahl (invasione)
+* Sconfiggi Maliketh (se avrai consegnato tutte le radici mortali a Gurranq avrà un dialogo unico)
+# Roundtable Hold
+* Parla con Roderica e Hewg
+# Liurnia of the Lakes East
+* Parla con Jar Bairn a Jarburg e consegnagli le Alexander's Innards
+* Ricarica l'area e raccogli gli oggetti da Jar Bairn e Diallos
 # Leyndell, Capital of Ash
+* Parla con Goldmask
+* Ricarica l'area per ottenere il suo set
+* Parla con Corhyn
+* Ricarica l'area per ottenere il suo set e la sua Bell Bearing
 # Subterranean Shunning-grounds
+* Colpisci l'altare nell'arena di Mohg ed esplora l'area sottostante
+* Parla con Hyetta
+* Fatti stringere dalle tre dita
+* Parla con Hyetta e ricarica l'area
+# Lyndell, Ashen Capital
+* Sconfiggi la Elden Beast e scegli il tuo finale
+
+(ATTENZIONE: farsi stringere dalle tre dita bloocherà tutti gli altri finali. Per annullare l'effetto sarà necessario andare nell'arena di Dragonlord Placidusax e usare il Miquella's Needle)
