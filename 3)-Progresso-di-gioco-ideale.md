@@ -91,11 +91,14 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 # Liurnia of the Lakes West
 * Diventa cavaliere di Ranni
 * _**Parla con Seluvis e ottieni la Seluvis's Potion (ATTENZIONE: proseguire nella quest di Seluvis potrebbe interrompere la quest di Ranni. Per poter continuare la quest di Ranni dopo aver concluso la quest di Seluvis, basta chiedere l'assoluzione alla Church of Vows)**_
+# Limgrave East
+* Parla con Sellen e ottieni informazioni su Radahn
+# Liurnia of the Lakes West
 * _**Trova la stanza segreta di Seluvis nascosta da un pavimento illusorio nelle rovine tra Ranni's Rise e Renna's Rise e trova il manichino di Sellen nascosto dietro una parete illusoria**_
 * _**Parla con Seluvis e acquista tutte le magie e i manichini**_
 * _**Parla di nuovo con Seluvis**_
 * _**Visita Altus Plateau**_
-# _**Altus Plateau**_
+# Altus Plateau
 * _**Ottieni la Amber Starlight (Pidia vende la Weathered Map che indica in quale porzione di mappa si trova)**_
 # _**Liurnia of the Lakes West**_
 * _**Consegna la Amber Starlight a Seluvis**_
@@ -103,8 +106,8 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * _**Somministra la Amber Daught a Ranni**_
 * _**Parla con Ranni**_
 * _**Torna alla Seluvis's Rise e ottieni il suo set dal suo cadavere**_
-# Limgrave East
-* Parla con Sellen e ottieni informazioni su Radahn
+# Liurnia of the Lakes East
+* Richiedi l'assoluzione alla Church of Vows per continuare la quest di Ranni
 # Rundtable Hold
 * Parla con Rogier
 * Consegna a Gideon la Seluvis's Potion
@@ -160,10 +163,51 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Ottieni la Valkyrie's Prosthesis al Shaded Castle e consegnala a Millicent (dopo averlo fatto si sblocca un nuovo dialogo e un nuovo incantesimo da Gowry)
 * Parla con Boc alla grazia Altus Highway Junction
 * Parla con Corhyn
-* Incontra Goldmask e riferisci a Corhyn
+* Vai alla Second Church of Marika e parla con Yura
+* Vai a Dominula, Windmill Village
+* Sconfiggi il Godskin Apostle e ricarica l'area
+* Parla con Millicent
+* Trova Goldmask e riferisci a Corhyn
+* Torna dove hai trovato Goldmask e parla con Corhyn
 # Mt Gelmir
 * Parla con Alexander
-* Attiva la quest di Patches
+* Segui le pietre luminose per iniziare la quest di Patches
+* Raggiungi Volcano Manor
+* Parla con tuti gli NPC a Volcano Manor e accetta la prima richiesta di Tanith
+* Completa la richiesta di Tanith
+* Parla con tutti gli NPC a Volcano manor e accetta la seconda richiesta di Tanith
+* Parla con Bernahl e ottieni Letter to Bernahl
+* Completa la richesta di Bernahal
+* Ottieni la Serpent's Amnion e consegnala a Rya
+* Parla con Tanith e ottieni il Tonic of Forgetfulness
+* Trova Rya e parlale. Ti chiederà di ucciderla e avrai tre possibilità:
+  * Se la uccidi otterrai il Daedicar's Woe
+  * Se le consegni il Tonic of Forgrtfulness si addormenterà e dopo aver sconfitto Rykard tornerà alla sua posizione originale a Volcano Manor. Ricaricando l'area sarà andata via lasciando indietro il Daedicar's Woe
+  * Se non fai nulla, dopo aver sconfitto Rykard, torna a parlarle. Ricaricando l'area sarà andata via lasciando indietro il Daedicar's Woe e la Zoraya's Letter
+* Completa la terza richiesta di Tanith
+* Parla con Diallos a Volcano Manor
+* Vai allo Shaded Castle e parla con Patches
+* Consegna le Dancer Castanets a Tanith
+# Liurnia of the Lakes East
+* Vai a Jarburg e parla con Jar Bairn
+* Parla con Diallos
+* Ricarica l'area (potresti dover ricaricare più volte) e parla con Jar Bairn e Diallos
+# Caelid
+* Trova Master Lusat
+# Limgrave East
+* Parla con Sellen
+# Limgrave South
+* Vai alle Witchbane Ruins e interagisci con il corpo di Sellen
+# Liurnia of the Lakes West
+* Vai nella stanza segreta di Seluvis e interagisci con il manichino di Sellen
+# Caelid South
+* Vai alla grazia Chamber Outside the Plaza e parla con Jerren
+# Limgrave South
+* Vai alle Witchbane Ruins e parla con Jerren
+# Raya Lucaria Academy
+* Troverai due simboli di evocazione:
+  * Se decidi di aiutare Sellen, parla con lei e ricarica l'area
+  * Se decidi di aiutare Jerren, ricarica l'area e parla con lui
 # Leyndell, Royal Capital
 * Trova Boggart
 # Forbidden Lands
