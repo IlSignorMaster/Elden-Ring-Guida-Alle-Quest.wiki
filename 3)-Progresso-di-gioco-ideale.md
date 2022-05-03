@@ -199,6 +199,8 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Vai a Jarburg e parla con Jar Bairn
 * Parla con Diallos
 * Ricarica l'area (potresti dover ricaricare più volte) e parla con Jar Bairn e Diallos
+# Limgrave East
+* Parla con Sellen
 # Caelid
 * Trova Master Lusat
 # Limgrave East
