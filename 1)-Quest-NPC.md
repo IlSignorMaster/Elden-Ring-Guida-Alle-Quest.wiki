@@ -252,9 +252,25 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 # [Bloody Finger Hunter Yura](https://eldenring.wiki.fextralife.com/Bloody+Finger+Hunter+Yura)
 ### NPC influenzati dalla quest: nessuno
 ### Azioni che non permettono di concludere la quest: Uccidere Yura, Yura non sopravvive all'invasione di Nerijus
+ATTENZIONE: se parli con Yura alle [rovine a sud del lago](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5&code=mapA) a Limgrave prima di essere invaso da Nerijus, Yura non si spoterà. Altrimenti Yura si troverà a nord della [Murkwater Cave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5918&code=mapA)
+
+Nel caso in cui sia Nerijus che Agheel sono stati sconfitti, Yura lascerà Limgrave
+
+* Parla con Yura alle [rovine a sud del lago](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5&code=mapA) a Limgrave
+* Sconfiggi [Flying Dragon Agheel](https://eldenring.wiki.fextralife.com/Flying+Dragon+Agheel) e torna a parlare con Yura
+* Sconfiggi Nerijus (invasione) davanti alla [Murkwater Cave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5918&code=mapA) (ATTENZIONE: Yura varrà in tuo soccorso. Per proseguire con la quest, Yura NON deve morire)
+* Troverai un simbolo di evocazione a [Raya Lucaria](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6252&code=mapA)
+* Aiuta Yura a sconfiggere Bloody Finger Ravenmount Assassin e parla con lui
+* Vai alla [Second Church of Marika](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5796&code=mapA) e parla con Yura
+* Alla grazia [Zamor Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3266&code=mapA) troverai Shabriri che si è impossessato del corpo di Yura
+* Puoi ottenere il suo set uccidendolo o interagendo con le Three Fingers e tornare alla grazia [Zamor Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3266&code=mapA)
 # [Knight Bernahl](https://eldenring.wiki.fextralife.com/Knight+Bernahl)
 ### NPC influenzati dalla quest: nessuno
 ### Azioni che non permettono di concludere la quest: Uccidere Bernahl, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy)
+* Parla con Bernahl alla [Warmaster's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1349&code=mapA) a Stormhill
+* Completa due richieste a [Volcano Manor](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3207&code=mapA) e parla con Bernahl
+* Completa la richiesta di Bernahl e torna da lui
+* Sconfiggi Bernahl (invasione) a [Crumbling Farum Azula](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4505&code=mapA)
 # [Patches](https://eldenring.wiki.fextralife.com/Patches)
 ### NPC influenzati dalla quest: nessuno
 ### Azioni che non permettono di concludere la quest: Uccidere Patches, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy)
