@@ -206,3 +206,112 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 # [Brother Corhyn](https://eldenring.wiki.fextralife.com/Brother+Corhyn)
 ### NPC influenzati dalla quest: [Goldmask](https://eldenring.wiki.fextralife.com/Goldmask)
 ### Azioni che non permettono di concludere la quest: Uccidere Corhyn, sconfiggere [Maliketh](https://eldenring.wiki.fextralife.com/Maliketh,+the+Black+Blade) prima che Corhyn abbia raggiunto le [Stargazers Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3405&code=mapA)
+* Parla con lui a Roundtable Hold
+* Dopo aver raggiunto Altus Plateau o aver sconfitto [Mad Tongue Alberich](https://eldenring.wiki.fextralife.com/Mad+Tongue+Alberich) e aver ottenuto il Cipher Pata, inizierà la sua quest alla ricerca di [Goldmask](https://eldenring.wiki.fextralife.com/Goldmask)
+* Parla con Corhyn alla grazia [Altus Highway Junction](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5799&code=mapA)
+* Interagisci con [Goldmask](https://eldenring.wiki.fextralife.com/Goldmask) al [ponte rotto](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5808&code=mapA) ad Altus Plateau
+* Torna da Corhyn e digli di aver trovato [Goldmask](https://eldenring.wiki.fextralife.com/Goldmask)
+* Parla con Corhyn al [ponte rotto](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5808&code=mapA) vicino a [Goldmask](https://eldenring.wiki.fextralife.com/Goldmask)
+* Dopo aver sconfitto lo spirito aureo di [Godfrey, First Elden Lord](https://eldenring.wiki.fextralife.com/Godfrey,+First+Elden+Lord+(Golden+Shade)), parla con Corhyn al [colosseo di Leyndell](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6135&code=mapA)
+* Ottieni l'incantesimo Law of Regression e usalo davanti alla [statua di Marika](http://giocareora.com/wp-content/uploads/2022/03/1648053250_Come-risolvere-lenigma-della-statua-a-Leyndell-Capital-City-in.jpg) con il messaggio "Regression" a terra
+* Leggi nulovamente il messaggio a terra, sarà diverso
+* Torna da Corhyn
+* Corhyn e [Goldmask](https://eldenring.wiki.fextralife.com/Goldmask) si sposteranno al ponte vicino alle [Stargazer's Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6136&code=mapA) a Mountaintops of Giants. Parla con Corhyn
+* Sconfiggi Maliketh
+* Raccogli la Mending Rune of Perfect Order dal [cadavere di Goldmask](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8402&code=mapC). Ricarica l'area per ottenere anche il suo set
+* Parla con Corhyn alla [Statua Lancia a Spirale](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7716&code=mapC) (se non lo trovi potrebbe essere ancora a [Mountanintops of Giants](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6136&code=mapA)
+# [Nepheli Loux](https://eldenring.wiki.fextralife.com/Nepheli+Loux)
+### NPC influenzati dalla quest: [Gatekeeper Gostoc](https://eldenring.wiki.fextralife.com/Goldmask) [Kenneth Haight](https://eldenring.wiki.fextralife.com/Kenneth+Haight)
+### Azioni che non permettono di concludere la quest: Uccidere Nepheli, consegnarle la pozione di [Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis)
+* Parla con lei a [Stormveil Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=961&code=mapA)
+* Dopo aver sconfitto [Godrick](https://eldenring.wiki.fextralife.com/Godrick+the+Grafted), parla con lei a Roundtable Hold (la troverai lì solo se avrai parlato con [Gideon Ofnir](https://eldenring.wiki.fextralife.com/Gideon+Ofnir))
+* Parla con lei al [Village of Albinaurics](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6124&code=mapA) e sconfiggi [Omenkiller](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1060&code=mapA)
+* Parla con lei a Roundtable Hold
+* Parla con [Gideon Ofnir](https://eldenring.wiki.fextralife.com/Gideon+Ofnir)
+* Ottieni The Stormhawk King alla [Chapel of Anticipation](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1371&code=mapA)
+* Consegnale The Stormhawk King
+* Completa la quest di [Kenneth Haight](https://eldenring.wiki.fextralife.com/Kenneth+Haight)
+* Vai alla [Throne Room](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8836&code=mapA) a Stormveil Castle e parla con lei (ATTENZIONE: per trovare Nepheli Loux alla Throne Room è necessario aver sconfitto [Morgott](https://eldenring.wiki.fextralife.com/Morgott+the+Omen+King) e [Baneful Shadow](https://eldenring.wiki.fextralife.com/Baleful+Shadow)
+# [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Seluvis)
+### NPC influenzati dalla quest: [Nepheli Loux](https://eldenring.wiki.fextralife.com/Nepheli+Loux) [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater) [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+### Azioni che non permettono di concludere la quest: Uccidere Seluvis
+* Parla con Seluvis e ottieni la Seluvis's Potion
+* Consegna la Seluvis's Potion. Potrai consegnarla a:
+  * [Nepheli Loux](https://eldenring.wiki.fextralife.com/Nepheli+Loux) (interromperà la sua quest)
+  * [Gideon Ofnir[(https://eldenring.wiki.fextralife.com/Gideon+Ofnir)
+  * [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater) (intteromperà la sua quest)
+* Trova la [stanza segreta](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8839&code=mapA) di Seluvis nascosta da un pavimento illusorio nelle rovine tra Ranni's Rise e Renna's Rise e trova il manichino di Sellen nascosto dietro una parete illusoria
+* Parla con Seluvis e acquista tutte le magie e i manichini
+* Parla di nuovo con Seluvis
+* Ottieni la [Amber Starlight](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5766&code=mapA) ad Altus Plateau ([Pidia](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2920&code=mapA) vende la Weathered Map che indica in quale porzione di mappa si trova)
+* Consegna la Amber Starlight a Seluvis
+* Ricarica l'area e ottieni la Amber Draught
+* Somministra la Amber Daught a [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+* Parla con [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+* Torna alla Seluvis's Rise e ottieni il suo set dal suo cadavere
+# [Bloody Finger Hunter Yura](https://eldenring.wiki.fextralife.com/Bloody+Finger+Hunter+Yura)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: Uccidere Yura, Yura non sopravvive all'invasione di Nerijus
+# [Knight Bernahl](https://eldenring.wiki.fextralife.com/Knight+Bernahl)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: Uccidere Bernahl, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy)
+# [Patches](https://eldenring.wiki.fextralife.com/Patches)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: Uccidere Patches, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy)
+# [Rya](https://eldenring.wiki.fextralife.com/Rya)
+### NPC influenzati dalla quest: [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart), [Tanith](https://eldenring.wiki.fextralife.com/Tanith)
+### Azioni che non permettono di concludere la quest: Uccidere Rya, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy), avanzare troppo nelle quest di Volcano Manor
+# [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater)
+### NPC influenzati dalla quest: [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart), [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Seluvis)
+### Azioni che non permettono di concludere la quest: Consegnargli la Seluvis's Potion
+# [Millicent](https://eldenring.wiki.fextralife.com/Millicent)
+### NPC influenzati dalla quest: [Gowry](https://eldenring.wiki.fextralife.com/Gowry)
+### Azioni che non permettono di concludere la quest: Uccidere Millicent
+# [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart)
+### NPC influenzati dalla quest: [Rya](https://eldenring.wiki.fextralife.com/Rya), [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater)
+### Azioni che non permettono di concludere la quest: Uccidere Boggart
+# [Latenna](https://eldenring.wiki.fextralife.com/Latenna)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: Uccidere Latenna, arrivare ad Altus Plateau senza averle parlato
+# [Ensha](https://eldenring.wiki.fextralife.com/Ensha)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: Ottenere il Haligtree Secret Medallion (Right) dopo aver sconfitto [Maliketh](https://eldenring.wiki.fextralife.com/Maliketh,+the+Black+Blade)
+# [Sorcerer Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier)
+### NPC influenzati dalla quest: [Fia](https://eldenring.wiki.fextralife.com/Fia), [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+### Azioni che non permettono di concludere la quest: Uccidere Rogier, proseguire troppo presto nella quest di [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+# [Diallos](https://eldenring.wiki.fextralife.com/Diallos)
+### NPC influenzati dalla quest: [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn)
+### Azioni che non permettono di concludere la quest: Uccidere Diallos, uccidere [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn) (ancora non accertato)
+# [Tanith](https://eldenring.wiki.fextralife.com/Tanith)
+### NPC influenzati dalla quest: [Rya](https://eldenring.wiki.fextralife.com/Rya)
+### Azioni che non permettono di concludere la quest: Sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy)
+# [War Counselor Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji)
+### NPC influenzati dalla quest: [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd)
+### Azioni che non permettono di concludere la quest: Uccidere Iji
+# [Pidia, Carian Servant](https://eldenring.wiki.fextralife.com/Pidia,+Carian+Servant)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: nessuno
+# [Irina](https://eldenring.wiki.fextralife.com/Irina)
+### NPC influenzati dalla quest: [Edgar](https://eldenring.wiki.fextralife.com/Edgar)
+### Azioni che non permettono di concludere la quest: Uccidere Irina
+# [Edgar](https://eldenring.wiki.fextralife.com/Edgar)
+### NPC influenzati dalla quest: [Irina](https://eldenring.wiki.fextralife.com/Irina)
+### Azioni che non permettono di concludere la quest: Uccidere Edgar
+# [Gideon Ofinir](https://eldenring.wiki.fextralife.com/Gideon+Ofnir)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: nessuno
+# [Gatekeeper Gostoc](https://eldenring.wiki.fextralife.com/Gatekeeper+Gostoc)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: Uccidere Gostoc
+# [Shabriri](https://eldenring.wiki.fextralife.com/Shabriri)
+### NPC influenzati dalla quest: nessuno
+### Azioni che non permettono di concludere la quest: nessuno
+# [Witch-Hunter Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren)
+### NPC influenzati dalla quest: [Sorceress Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen)
+### Azioni che non permettono di concludere la quest: Uccidere Jerren
+# [D, Beholder of Death (gemello di D)](https://eldenring.wiki.fextralife.com/D's+Twin+Brother)
+### NPC influenzati dalla quest: [Fia](https://eldenring.wiki.fextralife.com/Fia)
+### Azioni che non permettono di concludere la quest: Uccidere D, Beholder of Death (gemello di D)
+# [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn)
+### NPC influenzati dalla quest: [Diallos](https://eldenring.wiki.fextralife.com/Diallos)
+### Azioni che non permettono di concludere la quest: Uccidere Jar Bairn, uccidere i vasi viventi a Jarburg
