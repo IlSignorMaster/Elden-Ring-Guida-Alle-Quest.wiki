@@ -2,6 +2,7 @@ In questa sezione sono riportate le posizioni degli NPC nelle varie regioni
 # Limgrave
 ### White Face Varre
 * [Grazia The First Step](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3&code=mapA)
+* Roundtable Hold
 ### Renna 
 * [Church of Elleh](https://eldenring.wiki.fextralife.com/Interactive+Map?id=465&code=mapA)
 ### Roderika
