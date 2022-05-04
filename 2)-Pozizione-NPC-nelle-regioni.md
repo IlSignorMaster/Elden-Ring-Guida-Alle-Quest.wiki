@@ -35,8 +35,6 @@ In questa sezione sono riportate le posizioni degli NPC nelle varie regioni
 * [Bestial Sanctum](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1150&code=mapA)
 ### Merchant Kale
 * [Church of Elleh](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4&code=mapA)
-### Smithing Master Hewg
-* Roundtable Hold
 # Weeping Peninsula
 ### Irina
 * [Bridge of Sacrifice](https://eldenring.wiki.fextralife.com/Interactive+Map?id=489&code=mapA)
