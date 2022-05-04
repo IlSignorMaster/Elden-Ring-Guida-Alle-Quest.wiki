@@ -7,6 +7,7 @@ In questa sezione sono riportate le aree interessate dalle quest nelle varie reg
 * [Church of Elleh](https://eldenring.wiki.fextralife.com/Interactive+Map?id=465&code=mapA)
 ### Roderika
 * [Stormhill Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=536&code=mapA)
+* Roundtable Hold
 ### Boc the Seamster 
 * [A sud della grazia Agheel Lake North](https://eldenring.wiki.fextralife.com/Interactive+Map?id=367&code=mapA)
 * [Coastal Cave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=373&code=mapA)
