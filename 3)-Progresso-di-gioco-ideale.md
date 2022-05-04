@@ -91,6 +91,8 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 # Liurnia of the Lakes West
 * Diventa cavaliere di Ranni
 * _**Parla con Seluvis e ottieni la Seluvis's Potion (ATTENZIONE: proseguire nella quest di Seluvis potrebbe interrompere la quest di Ranni. Per poter continuare la quest di Ranni dopo aver concluso la quest di Seluvis, basta chiedere l'assoluzione alla Church of Vows)**_
+# Roundtable Hold
+* Consegna la Seluvi's Potion a Gideon Ofnir
 # Limgrave East
 * Parla con Sellen e ottieni informazioni su Radahn
 # Liurnia of the Lakes West
