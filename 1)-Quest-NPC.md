@@ -173,10 +173,10 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Accetta la sua richiesta
 * Vai al Sellia Hideway e interagisci con [Master Lusat](https://eldenring.wiki.fextralife.com/Interactive+map?id=8187&code=mapA)
 * Sconfiggi [Radahn](https://eldenring.wiki.fextralife.com/Starscourge+Radahn)
-* Parla con Jerren al [redmane Castle](https://eldenring.wiki.fextralife.com/Interactive+map?id=6459&code=mapA)
+* Parla con [Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren) al [Redmane Castle](https://eldenring.wiki.fextralife.com/Interactive+map?id=6459&code=mapA)
 * Parla con Sellen
 * Interagisci con il corpo di Sellen alle [Witchbane Ruins](https://eldenring.wiki.fextralife.com/Interactive+map?id=2916&code=mapA) e ottieni la Primveil Glinstone
-* Ricarica l'area e parla con Jerren
+* Ricarica l'area e parla con [Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren)
 * Vai a Three Sisters e trova la stanza segreta di [Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis) nascosta dietro un pavimento illusorio nelle [rovine](https://eldenring.wiki.fextralife.com/Interactive+map?id=8839&code=mapA) tra la Ranni's Rise e la Renna's Rise
 * Interagisci con il [manichino di Sellen](https://eldenring.wiki.fextralife.com/Interactive+map?id=2914&code=mapA) nascosto dietro una parete illusoria
 * Se non l'hai ancora fatto, sconfiggi [Rennala](https://eldenring.wiki.fextralife.com/Rennala,+Queen+of+the+Full+Moon+(NPC))
@@ -288,30 +288,88 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 # [War Counselor Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji)
 ### NPC influenzati dalla quest: [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd)
 ### Azioni che non permettono di concludere la quest: Uccidere Iji
+* Incontra Iji alle [Kingsrealm Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=808&code=mapA) a Liurnia
+* Dopo aver completato la quest di [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd) torna alle [Kingsrealm Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=808&code=mapA) e parla con Iji
+* Ricarica l'area per ottenere il Iji's Mirrorhelm e la Iji's Bell Bearing
 # [Pidia, Carian Servant](https://eldenring.wiki.fextralife.com/Pidia,+Carian+Servant)
 ### NPC influenzati dalla quest: nessuno
 ### Azioni che non permettono di concludere la quest: nessuno
+* Dopo aver consegnato a [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch) la Fingerslayer Blade o averle somministrato la Amber Draught, torna da [Pidia](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2920&code=mapA)
 # [Irina](https://eldenring.wiki.fextralife.com/Irina)
 ### NPC influenzati dalla quest: [Edgar](https://eldenring.wiki.fextralife.com/Edgar)
 ### Azioni che non permettono di concludere la quest: Uccidere Irina
+* Parla con Irina alla [Weeping Peinisula](https://eldenring.wiki.fextralife.com/Interactive+Map?id=489&code=mapA) e ottieni la Irina's Letter
+* Porta la Irina's Letter a [Edgar](https://eldenring.wiki.fextralife.com/Edgar) a [Castle Morne](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1127&code=mapA)
+* Ottieni la Grafted Blade Greatsword e consegnala a [Edgar](https://eldenring.wiki.fextralife.com/Edgar)
+* Torna da Irina e parla con [Edgar](https://eldenring.wiki.fextralife.com/Edgar)
+* Vai alla [Revenger's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1887&code=mapA) a Liurnia e sconfiggi [Edgar](https://eldenring.wiki.fextralife.com/Edgar) (invasione)
 # [Edgar](https://eldenring.wiki.fextralife.com/Edgar)
 ### NPC influenzati dalla quest: [Irina](https://eldenring.wiki.fextralife.com/Irina)
 ### Azioni che non permettono di concludere la quest: Uccidere Edgar
+* Parla con [Irina](https://eldenring.wiki.fextralife.com/Irina) alla [Weeping Peinisula](https://eldenring.wiki.fextralife.com/Interactive+Map?id=489&code=mapA) e ottieni la Irina's Letter
+* Porta la Irina's Letter a Edgar a [Castle Morne](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1127&code=mapA)
+* Ottieni la Grafted Blade Greatsword e consegnala a Edgar
+* Torna da [Irina](https://eldenring.wiki.fextralife.com/Irina) e parla con Edgar
+* Vai alla [Revenger's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1887&code=mapA) a Liurnia e sconfiggi Edgar (invasione)
 # [Gideon Ofinir](https://eldenring.wiki.fextralife.com/Gideon+Ofnir)
 ### NPC influenzati dalla quest: nessuno
-### Azioni che non permettono di concludere la quest: nessuno
+### Azioni che non permettono di concludere la quest: raggiungere gli obiettivi di quest dopo aver sconfitto [Maliketh](https://eldenring.wiki.fextralife.com/Maliketh,+the+Black+Blade)
+* Parla con Gideon Ofnir dopo aver raggiunto [Mohgwyn Dynasty Mausoleum](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4613&code=mapB) per ottenere Fevor's Cookbook [3]
+* Parla con Gideon Ofnir dopo aver raggiunto [Miquella's Haligtree](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4451&code=mapA) per ottenere Black Flame's Protection
+* Parla con Gideon Ofnir dopo aver sconfitto [Mohg, Lord of Blood](https://eldenring.wiki.fextralife.com/Mohg,+Lord+of+Blood) per ottenere Law of Casuality
+* Parla con Gideon Ofnir dopo aver sconfitto [Malenia, Blade of Miquella](https://eldenring.wiki.fextralife.com/Malenia,+Blade+of+Miquella) per ottenere Lord's Divine Fortification
 # [Gatekeeper Gostoc](https://eldenring.wiki.fextralife.com/Gatekeeper+Gostoc)
 ### NPC influenzati dalla quest: nessuno
 ### Azioni che non permettono di concludere la quest: Uccidere Gostoc
-# [Shabriri](https://eldenring.wiki.fextralife.com/Shabriri)
-### NPC influenzati dalla quest: nessuno
-### Azioni che non permettono di concludere la quest: nessuno
+
+(ATTENZIONE: ogni volta che muori a Stormveil Castle, Gostoc ruberà il 30% delle rune)
+* Ottenendo la Rusty Key, Gostoc metterà alcuni oggetti in vendita
+* Parla con Gostoc sul [tetto della cappella](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1119&code=mapA) dove trovi [Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier) per ottenere una Grace Mimic
+* Completa la quest di [Nepheli Loux](https://eldenring.wiki.fextralife.com/Nepheli+Loux)
+* Troverai Gostoc nella [Throne Room](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8835&code=mapA) dove venderà una Ancient Dragon Smithing Stone
 # [Witch-Hunter Jerren](https://eldenring.wiki.fextralife.com/Witch-Hunter+Jerren)
 ### NPC influenzati dalla quest: [Sorceress Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen)
 ### Azioni che non permettono di concludere la quest: Uccidere Jerren
+* Trova [Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen) alle [Waypoint Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=707&code=mapA) a Limgrave e accetta di diventare suo studente
+* Vai al Heremit Village al Mt. Gelmir e interagisci con [Sorcerer Azur](https://eldenring.wiki.fextralife.com/Interactive+map?id=2304&code=mapA) per ottenere la Comet Azur
+* Torna da [Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen) e mostrale la Comet Azur
+* Accetta la sua richiesta
+* Vai al Sellia Hideway e interagisci con [Master Lusat](https://eldenring.wiki.fextralife.com/Interactive+map?id=8187&code=mapA)
+* Sconfiggi [Radahn](https://eldenring.wiki.fextralife.com/Starscourge+Radahn)
+* Parla con Jerren al [Redmane Castle](https://eldenring.wiki.fextralife.com/Interactive+map?id=6459&code=mapA)
+* Parla con [Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen)
+* Interagisci con il corpo di [Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen) alle [Witchbane Ruins](https://eldenring.wiki.fextralife.com/Interactive+map?id=2916&code=mapA) e ottieni la Primveil Glinstone
+* Ricarica l'area e parla con Jerren
+* Vai a Three Sisters e trova la stanza segreta di [Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis) nascosta dietro un pavimento illusorio nelle [rovine](https://eldenring.wiki.fextralife.com/Interactive+map?id=8839&code=mapA) tra la Ranni's Rise e la Renna's Rise
+* Interagisci con il [manichino di Sellen](https://eldenring.wiki.fextralife.com/Interactive+map?id=2914&code=mapA) nascosto dietro una parete illusoria
+* Se non l'hai ancora fatto, sconfiggi [Rennala](https://eldenring.wiki.fextralife.com/Rennala,+Queen+of+the+Full+Moon+(NPC))
+* Vai a [Raya Lucaria Grand Library](https://eldenring.wiki.fextralife.com/Interactive+map?id=5846&code=mapA)
+* Troverai due simboli di evocazione:
+  * Se scegli di aiutare [Sellen](https://eldenring.wiki.fextralife.com/Sorceress+Sellen):
+    * Parla con lei. Otterrai il Glinstone Kris e Sellen potrà insegnarti una nuova magia
+    * Ricarica l'area e raccogli la Witch Glinstone Crown
+    * Torna da [Sorcerer Azur](https://eldenring.wiki.fextralife.com/Interactive+map?id=2304&code=mapA) e [Master Lusat](https://eldenring.wiki.fextralife.com/Interactive+map?id=8187&code=mapA) per ricevere il loro set
+  * Se scegli di aiutare Jerren:
+    * Parla con Jerren dove hai trovato i simboli di evocazione e per ottenere una Ancient Dragon Smithing Stone
+    * Puoi uccidere Jerren per ottenere il suo set
+    * Non puoi ottenere i set di [Sorcerer Azur](https://eldenring.wiki.fextralife.com/Interactive+map?id=2304&code=mapA) e [Master Lusat](https://eldenring.wiki.fextralife.com/Interactive+map?id=8187&code=mapA)
 # [D, Beholder of Death (gemello di D)](https://eldenring.wiki.fextralife.com/D's+Twin+Brother)
 ### NPC influenzati dalla quest: [Fia](https://eldenring.wiki.fextralife.com/Fia)
 ### Azioni che non permettono di concludere la quest: Uccidere D, Beholder of Death (gemello di D)
+* Consegnagli il Twinned Set a [Nokron](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6137&code=mapB)
+* Completa la quest di [Fia](https://eldenring.wiki.fextralife.com/Fia)
+* Uccidilo o ricarica l'area per ottenere il Twinned Set e la Inseparable Sword
 # [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn)
 ### NPC influenzati dalla quest: [Diallos](https://eldenring.wiki.fextralife.com/Diallos)
 ### Azioni che non permettono di concludere la quest: Uccidere Jar Bairn, uccidere i vasi viventi a Jarburg
+* Parla con Jar Bairn a [Jarburg](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6877&code=mapA)
+* Ricarica l'area e parla con Jar Bairn più volte
+* Completa la quest di [Diallos](https://eldenring.wiki.fextralife.com/Diallos)
+* Torna a Jarburg e parla più volte con [Diallos](https://eldenring.wiki.fextralife.com/Diallos)
+* Raggiungi le Mountaintops of Giants
+* Torna a Jarburg
+* Parla con [Diallos](https://eldenring.wiki.fextralife.com/Diallos)
+* Ricarica l'area e parla con Jar Bairn
+* Completa la quest di [Alexander](https://eldenring.wiki.fextralife.com/Iron+Fist+Alexander)
+* Consegna a Jar Bairn le Alexander's Innards e ricarica l'area
+* Raccogli i drop
