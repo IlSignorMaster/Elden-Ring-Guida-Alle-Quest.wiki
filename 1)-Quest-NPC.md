@@ -147,7 +147,7 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Parla con [Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji)
 * Dopo aver completato la quest di [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch) torna alla [Ranni's Rise](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1802&code=mapA) e sconfiggi Blaidd
 # [Fia](https://eldenring.wiki.fextralife.com/Fia)
-### NPC influenzati dalla quest: [Sorcerer Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier) [D, Hunter of the Dead](https://eldenring.wiki.fextralife.com/D,+Hunter+of+the+Dead), [D, Beholder of Death](https://eldenring.wiki.fextralife.com/D's+Twin+Brother)
+### NPC influenzati dalla quest: [Sorcerer Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier), [D, Hunter of the Dead](https://eldenring.wiki.fextralife.com/D,+Hunter+of+the+Dead), [D, Beholder of Death](https://eldenring.wiki.fextralife.com/D's+Twin+Brother)
 ### Azioni che non permettono di concludere la quest: Uccidere Fia
 * Parla con Fia dopo aver sconfitto [Godrick](https://eldenring.wiki.fextralife.com/Godrick+the+Grafted) (per parlare con Fia è necessario farsi stringere a lei)
 * Ottieni il Black Knifeprint dalle [Black Knife Catacombs](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1595&code=mapA)
@@ -221,7 +221,7 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Raccogli la Mending Rune of Perfect Order dal [cadavere di Goldmask](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8402&code=mapC). Ricarica l'area per ottenere anche il suo set
 * Parla con Corhyn alla [Statua Lancia a Spirale](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7716&code=mapC) (se non lo trovi potrebbe essere ancora a [Mountanintops of Giants](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6136&code=mapA)
 # [Nepheli Loux](https://eldenring.wiki.fextralife.com/Nepheli+Loux)
-### NPC influenzati dalla quest: [Gatekeeper Gostoc](https://eldenring.wiki.fextralife.com/Goldmask) [Kenneth Haight](https://eldenring.wiki.fextralife.com/Kenneth+Haight)
+### NPC influenzati dalla quest: [Gatekeeper Gostoc](https://eldenring.wiki.fextralife.com/Goldmask), [Kenneth Haight](https://eldenring.wiki.fextralife.com/Kenneth+Haight)
 ### Azioni che non permettono di concludere la quest: Uccidere Nepheli, consegnarle la pozione di [Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis)
 * Parla con lei a [Stormveil Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=961&code=mapA)
 * Dopo aver sconfitto [Godrick](https://eldenring.wiki.fextralife.com/Godrick+the+Grafted), parla con lei a Roundtable Hold (la troverai lì solo se avrai parlato con [Gideon Ofnir](https://eldenring.wiki.fextralife.com/Gideon+Ofnir))
@@ -233,7 +233,7 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Completa la quest di [Kenneth Haight](https://eldenring.wiki.fextralife.com/Kenneth+Haight)
 * Vai alla [Throne Room](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8836&code=mapA) a Stormveil Castle e parla con lei (ATTENZIONE: per trovare Nepheli Loux alla Throne Room è necessario aver sconfitto [Morgott](https://eldenring.wiki.fextralife.com/Morgott+the+Omen+King) e [Baneful Shadow](https://eldenring.wiki.fextralife.com/Baleful+Shadow)
 # [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Seluvis)
-### NPC influenzati dalla quest: [Nepheli Loux](https://eldenring.wiki.fextralife.com/Nepheli+Loux) [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater) [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+### NPC influenzati dalla quest: [Nepheli Loux](https://eldenring.wiki.fextralife.com/Nepheli+Loux), [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater), [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
 ### Azioni che non permettono di concludere la quest: Uccidere Seluvis
 * Parla con Seluvis e ottieni la Seluvis's Potion
 * Consegna la Seluvis's Potion. Potrai consegnarla a:
