@@ -273,7 +273,20 @@ Nel caso in cui sia Nerijus che Agheel sono stati sconfitti, Yura lascerà Limgr
 * Sconfiggi Bernahl (invasione) a [Crumbling Farum Azula](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4505&code=mapA)
 # [Patches](https://eldenring.wiki.fextralife.com/Patches)
 ### NPC influenzati dalla quest: nessuno
-### Azioni che non permettono di concludere la quest: Uccidere Patches, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy)
+### Azioni che non permettono di concludere la quest: Uccidere Patches, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy) troppo presto
+* Trova Patches a [Murkwater Cave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1222&code=mapA) e accetta la sua resa durante la Boss Fight. Otterrai il gesto Grovel for Mercy
+* Puoi colpirlo per renderlo aggressivo di nuovo. Lasciati colpire, ti chiederà di arrenderti. Usa il gesto Grovel for Mercy per farlo tornare amichevole. Otterrai il gesto Extreme Repentance
+* Parla con Patches, è indifferente perdonarlo o meno
+* Ricaricando l'area apparirà un foziere. Aprilo subito o acquista da Patches prima (OPZIONALE)
+* Patches si spoterà nelle seguenti zone opzionali:
+  * [Scenic Isle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3272&code=mapA) a Liurnia dove vi parlerà della Virgin Abductor che possiede ancora la magia di trasferimento
+  * Mt. Gelmir dove vi butterà nel burrone se seguirete le Rainbow Stones
+* Completate una richiesta di Volcano Manor
+* Parlate con Patches a [Volcano Manor](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3539&code=mapA), riceverete la Letter to Patches
+* Completate la sua richiesta e tornate a parlare con lui
+* Ricarica l'area e parla di nuovo con Patches
+* Dopo aver sconfitto [Rykard](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy) parlate con Patches allo [Shaded Castle]8https://eldenring.wiki.fextralife.com/Interactive+Map?id=8844&code=mapA)
+* Potrai trovare di nuovo Patches a [Murkwater Cave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1222&code=mapA) come boss. Accettate di nuovo la sua resa per ottenere il gesto Patches' Crouch
 # [Rya](https://eldenring.wiki.fextralife.com/Rya)
 ### NPC influenzati dalla quest: [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart), [Tanith](https://eldenring.wiki.fextralife.com/Tanith)
 ### Azioni che non permettono di concludere la quest: Uccidere Rya, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy), avanzare troppo nelle quest di Volcano Manor
