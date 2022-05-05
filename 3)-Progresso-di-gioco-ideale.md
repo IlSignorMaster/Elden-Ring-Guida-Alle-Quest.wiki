@@ -43,6 +43,8 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Ottieni la prima Shabriri Grape
 # Roundtable Hold
 * Parla con Rogier
+# Stormveil Castle
+* Interagisci con la pozza di sangue di Rogier vicino al cadavere gigante
 # Limgrave West
 * Parla con Varre 
 # Liurnia of the Lakes South
