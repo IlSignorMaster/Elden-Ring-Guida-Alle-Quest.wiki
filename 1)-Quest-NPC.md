@@ -417,6 +417,20 @@ ATTENZIONE: è possibile salvare Boggart acquistando solo la Rya's Necklace quan
 # [Tanith](https://eldenring.wiki.fextralife.com/Tanith)
 ### NPC influenzati dalla quest: [Rya](https://eldenring.wiki.fextralife.com/Rya)
 ### Azioni che non permettono di concludere la quest: Sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy)
+* Accetta l'invito di Tanith e ottieni la Drawing-Room Key
+* Prendi la Letter from Volcano Manor nella stanza aperta con la Drawing-Room Key
+* Parla con Tanith
+* Completa la richiesta e torna da Tanith
+* Ricarica l'area e prendi la seconda Letter from Volcano Manor
+* Completa la richiesta e torna da Tanith
+* Ricarica l'area e prendi la Red Letter
+* Completa la richiesta e torna da Tanith, che ti chiederà se vuoi incontrare il loro lord
+* Sconfiggi [Rykard](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy) e parla con Tanith
+* Ricarica l'area e vai nell'arena di [Rykard](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy) e parla con Tanith
+* Consegnale le Dancer's Castanets ricevute da Patches (OPZIONALE)
+* Uccidi Tanith e sconfiggi l'invasore
+
+ATTENZIONE: ancora non è accertato se questo è l'unico finale di quest)
 # [War Counselor Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji)
 ### NPC influenzati dalla quest: [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd)
 ### Azioni che non permettono di concludere la quest: Uccidere Iji
