@@ -195,7 +195,7 @@ ATTENZIONE: se [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd) o [Iji](ht
     * Non puoi ottenere i set di [Sorcerer Azur](https://eldenring.wiki.fextralife.com/Interactive+map?id=2304&code=mapA) e [Master Lusat](https://eldenring.wiki.fextralife.com/Interactive+map?id=8187&code=mapA)
 # [Gowry](https://eldenring.wiki.fextralife.com/Gowry)
 ### NPC influenzati dalla quest: [Millicent](https://eldenring.wiki.fextralife.com/Millicent)
-### Azioni che non permettono di concludere la quest: Uccidere Gowry
+### Azioni che non permettono di concludere la quest: nessuna
 * Parla con Gowry alla [Gowry's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3188&code=mapA)
 * Sconfiggi [Commander O'Neil](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1560&code=mapA)
 * Porta il Unalloyed Gold Needle a Gowry
@@ -279,7 +279,7 @@ Nel caso in cui sia Nerijus che Agheel sono stati sconfitti, Yura lascerà Limgr
 ### NPC influenzati dalla quest: nessuno
 ### Azioni che non permettono di concludere la quest: Uccidere Patches, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy) troppo presto
 * Trova Patches a [Murkwater Cave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1222&code=mapA) e accetta la sua resa durante la Boss Fight. Otterrai il gesto Grovel for Mercy
-* Puoi colpirlo per renderlo aggressivo di nuovo. Lasciati colpire, ti chiederà di arrenderti. Usa il gesto Grovel for Mercy per farlo tornare amichevole. Otterrai il gesto Extreme Repentance
+* Puoi colpirlo per renderlo aggressivo di nuovo. Lasciati colpire, ti chiederà di arrenderti. Usa il gesto Grovel for Mercy o fatti uccidere per farlo tornare amichevole. Otterrai il gesto Extreme Repentance
 * Parla con Patches, è indifferente perdonarlo o meno
 * Ricaricando l'area apparirà un foziere. Aprilo subito o acquista da Patches prima (OPZIONALE)
 * Patches si spoterà nelle seguenti zone opzionali:
@@ -389,10 +389,31 @@ ATTENZIONE: è possibile salvare Boggart acquistando solo la Rya's Necklace quan
 ### Azioni che non permettono di concludere la quest: Uccidere Rogier, iniziare la quest di [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
 * Parla con Rogier a [Stormveil Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1103&code=mapA)
 * Dopo aver sconfitto [Godrick](https://eldenring.wiki.fextralife.com/Godrick+the+Grafted) parla con Rogier a Roundtable Hold
-* 
+* Torna a parlare con Rogier
+* Parla con [Fia](https://eldenring.wiki.fextralife.com/Fia)
+* Ottieni il Black Knifeprint alle [Black Knife Catacombs](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1595&code=mapA)
+* Consegna il Black Knifeprint a Rogier
+* Ricarica l'area e parla con Rogier
+* Parla con [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch) alle [Three Sisters](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8826&code=mapA)
+* Torna a parlare con Rogier
+* Parla di nuovo con [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch) e diventa suo cavaliere
+* Parla con Rogier. Ricaricando l'area troverai Rogier in un sonno profondo
+* Dopo aver sconfitto [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd) alla [Ranni's Rise](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1802&code=mapA) raccogli i drop dal cadavere di Rogier a Roundtable Hold
 # [Diallos](https://eldenring.wiki.fextralife.com/Diallos)
 ### NPC influenzati dalla quest: [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn)
 ### Azioni che non permettono di concludere la quest: Uccidere Diallos, uccidere [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn) (ancora non accertato)
+* Parla con Diallos a Roundtable Hold
+* Parla con Diallos vicino alla grazia [Academy Gate Town](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6128&code=mapA)
+* Parla con Diallos a Roundtable Hold
+* Parla con Diallos a Volcano Manor
+* Completato la seconda richiesta di [Tanith](https://eldenring.wiki.fextralife.com/Tanith)
+* Parla con [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn) a [Jarburg](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7021&code=mapA) e ricarica l'area fin quando non ti dirà di un nuovo arrivato a Jarburg
+* Parla con Diallos a Jarburg
+* Fai passare del tempo e torna a parlare con Diallos e con [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn)
+* Fai passare del tempo e torna a parlare con Diallos
+* Ricarica l'area e parla con [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn)
+* Fai passare del tempo e raccogli i drop dal cadavere di Diallos
+  * Se avrai già completato la terza richiesta di [Tanith](https://eldenring.wiki.fextralife.com/Tanith), sul cadavere apparirà anche la Hollow's Petal Whip 
 # [Tanith](https://eldenring.wiki.fextralife.com/Tanith)
 ### NPC influenzati dalla quest: [Rya](https://eldenring.wiki.fextralife.com/Rya)
 ### Azioni che non permettono di concludere la quest: Sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy)
