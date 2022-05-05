@@ -96,6 +96,8 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 # [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
 ### NPC influenzati dalla quest: [War Counselor Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji), [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd), [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis), [Sorcerer Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier)
 ### Azioni che non permettono di concludere la quest: nessuna
+
+ATTENZIONE: se [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd) o [Iji](https://eldenring.wiki.fextralife.com/War+Counselor+Iji) sono ostili nei tuoi confronti, Ranni non vorrà parlare con te. Vai alla [Church of Vows](https://eldenring.wiki.fextralife.com/Interactive+Map?id=801&code=mapA) e richiedi l'assoluzione
 * Quando ottieni Torrent, vai alla [Church of Elleh](https://eldenring.wiki.fextralife.com/Interactive+Map?id=465&code=mapA). Si presenterà sotto il nome di Renna e ti darà la Spirit Calling Bell e le Lone Wolf Ashes
 * Parla con Ranni alla [Ranni's Rise](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8826&code=mapA)
 * Diventa suo cavaliere
@@ -384,7 +386,10 @@ ATTENZIONE: è possibile salvare Boggart acquistando solo la Rya's Necklace quan
 * Dopo aver ottenuto il Haligtree Secret Medallion (Right), sconfiggi Ensha a Roundtable Hold
 # [Sorcerer Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier)
 ### NPC influenzati dalla quest: [Fia](https://eldenring.wiki.fextralife.com/Fia), [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
-### Azioni che non permettono di concludere la quest: Uccidere Rogier, proseguire troppo presto nella quest di [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+### Azioni che non permettono di concludere la quest: Uccidere Rogier, iniziare la quest di [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
+* Parla con Rogier a [Stormveil Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1103&code=mapA)
+* Dopo aver sconfitto [Godrick](https://eldenring.wiki.fextralife.com/Godrick+the+Grafted) parla con Rogier a Roundtable Hold
+* 
 # [Diallos](https://eldenring.wiki.fextralife.com/Diallos)
 ### NPC influenzati dalla quest: [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn)
 ### Azioni che non permettono di concludere la quest: Uccidere Diallos, uccidere [Jar Bairn](https://eldenring.wiki.fextralife.com/Jar+Bairn) (ancora non accertato)
