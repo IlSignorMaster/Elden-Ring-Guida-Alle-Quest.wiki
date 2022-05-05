@@ -274,7 +274,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Hyetta
 * Fatti stringere dalle tre dita
 * Parla con Hyetta e ricarica l'area
-# Lyndell, Ashen Capital
+# Leyndell, Ashen Capital
 * Sconfiggi la Elden Beast e scegli il tuo finale
 
 (ATTENZIONE: farsi stringere dalle tre dita bloocherà tutti gli altri finali. Per annullare l'effetto sarà necessario andare nell'arena di Dragonlord Placidusax e usare il Miquella's Needle)
