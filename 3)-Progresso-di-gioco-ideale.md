@@ -251,7 +251,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Più avanti troverai due simboli di evocazione:
   * Se scegli di aiutare Millicent, parla con lei e ricarica l'area per ricevere il Rotten Winged Sword Insignia e il Unalloyed Gold Needle
   * Se scegli di invaderla otterrai Millicent's Prosthesis
-* Usa il Unalloyed Gold Needle sul bocciolo di marcescenza nell'arena di Malenia per ricevere il Miquella's Needle
+* Usa il Unalloyed Gold Needle sulla Scarlet Aeonia nell'arena di Malenia per ricevere il Miquella's Needle
 # Subterranean Shunning-Grounds
 * Torna dove hai trovato il corpo del Dung Eater e consegnagli cinque Seedbed Curse
 * Ricarica l'area per ottenere il suo set
