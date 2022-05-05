@@ -1,0 +1,1 @@
+Si ringrazia KisukoEV per aver revisionato la guida
