@@ -1,4 +1,4 @@
-In questa sezione sono riportate tutte le singole quest degli NPC
+In questa sezione sono riportate dettagliatamente tutte le quest degli NPC
 # [White Mask Varre](https://eldenring.wiki.fextralife.com/White+Mask+Varre)
 ### NPC influenzati dalla quest: [Hyetta](https://eldenring.wiki.fextralife.com/Hyetta)
 ### Azioni che non permettono di concludere la quest: Uccidere Varre prima dell'ivasione
@@ -14,9 +14,10 @@ In questa sezione sono riportate tutte le singole quest degli NPC
   * Trovando la vergine morta alla [Church of Inhibition](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1816&code=mapA)
   * Uccidendo [Irina](https://eldenring.wiki.fextralife.com/Interactive+Map?id=489&code=mapA)
   * Uccidendo [Hyetta](https://eldenring.wiki.fextralife.com/Interactive+Map?id=854&code=mapA) (questo non permetterà di continuare la quest di Hyetta)
+  * Trovando la vergine morta alla [Chapel of Anticipation](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1221&code=mapA)
 * Consegna a Varre il Bloodied Lord of Blood’s Favor. Otterrai un Bloody Finger riutilizzabile e la Pureblood Knight's Medal
 * Utilizza il Pureblood Knight's Medal per raggiungere il Mohgwyn Palace
-* Verrai invaso da altre maschere bianche. Uccidile per ricevere il set
+* Verrai invaso da altre maschere bianche. Uccidile per ricevere il set (ATTENZIONE: una volta sconfitto [Mohg](https://eldenring.wiki.fextralife.com/Mohg,+Lord+of+Blood) non sarà possibile essere invaso dalle maschere bianche)
 * Interagisci con il segno di evocazione rosso che si trova vicino alla grazia [Mausoleum Dynasty Midpoint](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4585&code=mapB) per invaderlo
 # [Boc the Seamster](https://eldenring.wiki.fextralife.com/Boc+the+Seamster)
 ### NPC influenzati dalla quest: nessuno
@@ -79,8 +80,8 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Sconfiggi Edgar the Revenger alla [Revenger's Shack](https://eldenring.wiki.fextralife.com/Interactive+map?id=1887&code=mapA) a Liurnia
 * Parla con Hyetta alla grazia [Gate Town Bridge](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3864&code=mapA) a Liurnia
 * Consegnale una Shabriri Grape
-* Sconfiggi Festering Fingerprint Vyke alla [Church of Inibition](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1859&code=mapA) a Liurnia
-* Parla con Hyetta alla [Beldum Church](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2820&code=mapA) a Liurnia
+* Sconfiggi Festering Fingerprint Vyke alla [Church of Inibition](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1859&code=mapA) a Liurnia (ATTENZIONE: una volta sconfitta Royal Knight Loretta al [Caria Manor](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1540&code=mapA) non sarà possibile essere invaso da Vyke) 
+* Parla con Hyetta alla [Bellum Church](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2820&code=mapA) a Liurnia
 * Consegnale la Fingerprint Grape
 * Parla con lei alla [Frenzied Flame Proscription](https://eldenring.wiki.fextralife.com/Interactive+Map?id=7709&code=mapA)
 # [Kenneth Haight](https://eldenring.wiki.fextralife.com/Kenneth+Haight)
@@ -120,7 +121,7 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 * Sconfiggi [Astel](https://eldenring.wiki.fextralife.com/Astel+Naturalborn+of+the+Void)
 * Procedi al [Moonlight Altar](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1407&code=mapA) e raggiungi la [Cathedral of Manus Celes](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1417&code=mapA)
 * Scendi nel buco e interagisci con Ranni per ricevere la Dark Moon Greatsword
-* Se ottieni il finale Age of Stars, torna alla [Ranni's Rise](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8826&code=mapA) per un dialogo aggiuntivo di Miniature Ranni
+* Una volta restituito il Dark Moon Ring a Ranni, torna alla [Ranni's Rise](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8826&code=mapA) per un dialogo aggiuntivo di Miniature Ranni
 # [Iron Fist Alexander](https://eldenring.wiki.fextralife.com/Iron+Fist+Alexander)
 ### NPC influenzati dalla quest: nessuno
 ### Azioni che non permettono di concludere la quest: Uccidere Alexander
@@ -225,7 +226,7 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 ### Azioni che non permettono di concludere la quest: Uccidere Nepheli, consegnarle la pozione di [Seluvis](https://eldenring.wiki.fextralife.com/Preceptor+Seluvis)
 * Parla con lei a [Stormveil Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=961&code=mapA)
 * Dopo aver sconfitto [Godrick](https://eldenring.wiki.fextralife.com/Godrick+the+Grafted), parla con lei a Roundtable Hold (la troverai lì solo se avrai parlato con [Gideon Ofnir](https://eldenring.wiki.fextralife.com/Gideon+Ofnir))
-* Parla con lei al [Village of Albinaurics](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6124&code=mapA) e sconfiggi [Omenkiller](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1060&code=mapA)
+* Parla con lei al [Village of Albinaurics](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6124&code=mapA) (se non la trovi accelera il tempo fino alla notte) e sconfiggi [Omenkiller](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1060&code=mapA)
 * Parla con lei a Roundtable Hold
 * Parla con [Gideon Ofnir](https://eldenring.wiki.fextralife.com/Gideon+Ofnir)
 * Ottieni The Stormhawk King alla [Chapel of Anticipation](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1371&code=mapA)
@@ -289,10 +290,38 @@ Nel caso in cui sia Nerijus che Agheel sono stati sconfitti, Yura lascerà Limgr
 * Potrai trovare di nuovo Patches a [Murkwater Cave](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1222&code=mapA) come boss. Accettate di nuovo la sua resa per ottenere il gesto Patches' Crouch
 # [Rya](https://eldenring.wiki.fextralife.com/Rya)
 ### NPC influenzati dalla quest: [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart), [Tanith](https://eldenring.wiki.fextralife.com/Tanith)
-### Azioni che non permettono di concludere la quest: Uccidere Rya, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy), avanzare troppo nelle quest di Volcano Manor
+### Azioni che non permettono di concludere la quest: Uccidere Rya, sconfiggere [Rykard, Lord of Blasphemy](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy), completare troppo velocenmente le richieste di Volcano Manor
+* Parla con Rya vicino al [telescopio di Liurnia](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6127&code=mapA)
+* Parla con [Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart) alla [Boilprawn Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4545&code=mapA) e acquista da lui la Rya's Necklace
+* Consegna la Rya's Necklace a Rya
+* Rya può essere trovata ad Altus Plateu in due posizioni, in base a come sei arrivato ad Altus Plateau:
+  * In cima al [Grand Lift of Dectus](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6265&code=mapA), se hai utilizzato il montacarichi
+  * Alle [Lux Ruins](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6264&code=mapA), se hai percorso il [Ruin-Strewn Precipice](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1652&code=mapA)
+
+ATTENZIONE: se non dovesse apparire in nessuna di queste due posizioni utilizza di nuovo il montacarichi per farla apparire in cima al [Grand Lift of Dectus](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6265&code=mapA)
+* Parla con Rya a [Volcano Manor](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3215&code=mapA)
+* Completa la prima richiesta di [Tanith](https://eldenring.wiki.fextralife.com/Tanith)
+* Parla con Rya, che si troverà in una stanza diversa e sarà nella sua forma serpentina
+* Completa la seconda richiesta di [Tanith](https://eldenring.wiki.fextralife.com/Tanith)
+* Parla con Rya, che sarà in forma umana
+* Trova la parete illusoria ed esplora l'area dietro di essa fino a raggiungere la grazia [Prison Town Church](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4520&code=mapA) (ATTENZIONE: per proseguire la quest di Rya sarà necessario aprire le porte che troverai)
+* Torna da Rya e dille cosa hai trovato
+* Parla di Rya (o Zoraya) a [Tanith](https://eldenring.wiki.fextralife.com/Tanith) (OPZIONALE)
+* Sconfiggi il Godskin Noble nel [Temple of Eiglay](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4136&code=mapA) e ottieni il Serpent's Amnion
+* Consegna il Serpent's Amnion a Rya
+* Parla di Rya a [Tanith](https://eldenring.wiki.fextralife.com/Tanith) per ottenere il Tonic of Forgetfulness (OPZIONALE)
+* Trova Rya all'interno del Legacy Dungeon. Si trova in una [piccola stanza](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8840&code=mapA) piena di gabbie e teschi adiacente a una pozza di lava, appena prima di una scala a pioli
+* Parla con Rya. La quest può concludersi in tre modi:
+  * Se la uccidi otterrai la Daedicar's Woe
+  * Se la lasci in vita, sconfiggi [Rykard](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy), torna a parlare con Rya e ricarica l'area. Otterrai la Daedicar's Woe e la Zoraya's Letter
+  * Se le consegni il Tonic of Forgetfulness, sconfiggi [Rykard](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy) e assicurati che tutti abbiano lasciato Volcano Manor. Parla con Rya a Volcano Manor e ricarica l'area per ottenere la Daedicar's Woe
 # [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater)
 ### NPC influenzati dalla quest: [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart), [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Seluvis)
-### Azioni che non permettono di concludere la quest: Consegnargli la Seluvis's Potion
+### Azioni che non permettono di concludere la quest: Uccidere il corpo del Dung Eater, consegnargli la Seluvis's Potion
+* Dopo aver raggiunto Leyndell, Dung Eater apparirà a Roundtable Hold
+* Ottieni una Seedbed Curse e mostrala al Dung Eater, otterrai la Sewer-Gaol Key
+* Libera e parla con il corpo del Dung Eater nelle [Subterranean Shunning-Grounds](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4603&code=mapA)
+* Torna nella stanza dove si trovava a Roundhold Table e interagisci con il suo messaggio di sfida
 # [Millicent](https://eldenring.wiki.fextralife.com/Millicent)
 ### NPC influenzati dalla quest: [Gowry](https://eldenring.wiki.fextralife.com/Gowry)
 ### Azioni che non permettono di concludere la quest: Uccidere Millicent
