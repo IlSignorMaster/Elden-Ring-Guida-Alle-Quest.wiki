@@ -40,7 +40,7 @@ In questa sezione sono riportate dettagliatamente tutte le quest degli NPC
 # [Roderika](https://eldenring.wiki.fextralife.com/Roderika)
 ### NPC influenzati dalla quest: [Hewg](https://eldenring.wiki.fextralife.com/Smithing+Master+Hewg)
 ### Azioni che non permettono di concludere la quest: Uccidere Roderika
-ATTENZIONE: Per ricevere le Spirit of the Jellyfish Ashes's e successivamente il Primal Glinstone Blade Tailisman, sarà necessario parlare con Roderika **_prima_** di raggiungere Liurnia
+ATTENZIONE: Per ricevere le Spirit of the Jellyfish Ashes's e successivamente il Primal Glinstone Blade Tailisman, sarà necessario parlare con Roderika PRIMA di raggiungere Liurnia
 * Ascolta tutti i dialoghi di Roderika alla [Stormhill Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=536&code=mapA) a Limgrave
 * Ottieni il Chrysalids' Memento nel [Stormveil Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=925&code=mapA) e riportalo a Roderika (OPZIONALE)
 * Parla più volte con Roderika e [Hewg](https://eldenring.wiki.fextralife.com/Smithing+Master+Hewg) al Roundtable Hold
@@ -194,9 +194,10 @@ ATTENZIONE: Dopo avergli consegnato la quarta radice mortale diventerà ostile. 
 # [Gowry](https://eldenring.wiki.fextralife.com/Gowry)
 ### NPC influenzati dalla quest: [Millicent](https://eldenring.wiki.fextralife.com/Millicent)
 ### Azioni che non permettono di concludere la quest: Uccidere Gowry
-* Parla a Gowry alla [Gowry's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3188&code=mapA)
+* Parla con Gowry alla [Gowry's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3188&code=mapA)
 * Sconfiggi [Commander O'Neil](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1560&code=mapA)
 * Porta il Unalloyed Gold Needle a Gowry
+* Ricarica l'area e ottieni il Unalloyed Gold Needle da Gowry
 * Porta il Unalloyed Gold Needle a [Millicent](https://eldenring.wiki.fextralife.com/Millicent) alla [Church of the Plague](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3269&code=mapA) e ricarica l'area
 * Parla con [Millicent](https://eldenring.wiki.fextralife.com/Millicent) e ricarica nuovamente l'area
 * Vai alla [Gowry's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6120&code=mapA) e parla con [Millicent](https://eldenring.wiki.fextralife.com/Millicent)
@@ -316,24 +317,71 @@ ATTENZIONE: se non dovesse apparire in nessuna di queste due posizioni utilizza 
   * Se la lasci in vita, sconfiggi [Rykard](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy), torna a parlare con Rya e ricarica l'area. Otterrai la Daedicar's Woe e la Zoraya's Letter
   * Se le consegni il Tonic of Forgetfulness, sconfiggi [Rykard](https://eldenring.wiki.fextralife.com/Rykard,+Lord+of+Blasphemy) e assicurati che tutti abbiano lasciato Volcano Manor. Parla con Rya a Volcano Manor e ricarica l'area per ottenere la Daedicar's Woe
 # [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater)
-### NPC influenzati dalla quest: [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart), [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Seluvis)
+### NPC influenzati dalla quest: [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart), [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Seluvis), [Roderika](https://eldenring.wiki.fextralife.com/Roderika) (dialoghi unici nelle varie fasi della quest indicati con *)
 ### Azioni che non permettono di concludere la quest: Uccidere il corpo del Dung Eater, consegnargli la Seluvis's Potion
-* Dopo aver raggiunto Leyndell, Dung Eater apparirà a Roundtable Hold
+* Dopo aver raggiunto Leyndell, Dung Eater apparirà a Roundtable Hold (*)
 * Ottieni una Seedbed Curse e mostrala al Dung Eater, otterrai la Sewer-Gaol Key
 * Libera e parla con il corpo del Dung Eater nelle [Subterranean Shunning-Grounds](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4603&code=mapA)
-* Torna nella stanza dove si trovava a Roundhold Table e interagisci con il suo messaggio di sfida
+* Torna nella stanza dove si trovava a Roundhold Table e interagisci con il suo messaggio di sfida (*)
+* Sconfiggi Dung Eater alla [Outer Moat](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4605&code=mapA) (invasione)
+
+ATTENZIONE: per ottenere la Seedbed Curse da [Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart) sarà necessario completare la sua quest prima passare al prossimo punto
+* Parla con il Dung Eater a Roundtable Hold (*)
+* Consegna 5 Seedbed Curse al corpo del Dung Eater nelle [Subterranean Shunning-Grounds](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4603&code=mapA) per ottenere la Mending Rune of the Fell Curse
+* Ricarica l'area per ottenere il suo set (*)
 # [Millicent](https://eldenring.wiki.fextralife.com/Millicent)
 ### NPC influenzati dalla quest: [Gowry](https://eldenring.wiki.fextralife.com/Gowry)
 ### Azioni che non permettono di concludere la quest: Uccidere Millicent
+* Parla con [Gowry](https://eldenring.wiki.fextralife.com/Gowry) alla [Gowry's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3188&code=mapA)
+* Sconfiggi [Commander O'Neil](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1560&code=mapA)
+* Porta il Unalloyed Gold Needle a [Gowry](https://eldenring.wiki.fextralife.com/Gowry)
+* Ricarica l'area e ottieni il Unalloyed Gold Needle da [Gowry](https://eldenring.wiki.fextralife.com/Gowry)
+* Porta il Unalloyed Gold Needle a Millicent alla [Church of the Plague](https://eldenring.wiki.fextralife.com/Interactive+Map?id=3269&code=mapA) e ricarica l'area
+* Parla con Millicent e ricarica nuovamente l'area
+* Vai alla [Gowry's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6120&code=mapA) e parla con Millicent
+* Ricarica l'area e parla con [Gowry](https://eldenring.wiki.fextralife.com/Gowry)
+* Parla con Millicent ad [Altus Plateau](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5792&code=mapA)
+* Ottieni la Valkyrie's Prosthsis allo [Shaded Castle](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2840&code=mapA)
+* Consegna la Valkyrie's Prosthesis a Millicent
+* Sconfiggi Godskin Apostle a [Dominula](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5805&code=mapA)
+* Parla con Millicent alla grazia [Windmill Heights](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5809&code=mapA) (se non la vedi ricarica l'area)
+* Parla con Millicent a [Mountaintops of Giants](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8848&code=mapA)
+* Parla con Millicent alla grazia [Prayer Room](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8847&code=mapA) a Elphael Brace of the Haligtree
+* Sconfiggi Ulcerated Tree Spirit nella pozza di marcescenza
+* Nella zona dove hai sconfitto Ulcerated Tree Spirit troverai due simboli di evocazione:
+  * Se decidi di invadere Millicent otterrai la Millicent's Prosthesis e la quest finirà
+  * Se decidi di aiutarla  otterrai la Rotten Winged Sword Insigna
+* Se aiuti Millicent, ricarica l'area. Troverai Millicent nelle vicinanze dei simboli
+  * Puoi ottenere la Millicent's Prosthesis uccidendo Millicent e la quest finirà
+* Parla con Millicent
+* Ricarica l'area e parla di nuovo con Millicent, otterai il Unalloyed Gold Needle
+* Sconfiggi [Malenia](https://eldenring.wiki.fextralife.com/Malenia+Blade+of+Miquella)
+* Ricarica l'area e interagisci con la Scarlet Aeonia presente nell'arena di [Malenia](https://eldenring.wiki.fextralife.com/Malenia+Blade+of+Miquella) per ottenere il Miquella's Needle
+* Torna da [Gowry](https://eldenring.wiki.fextralife.com/Gowry) e parla con lui. Puoi uccidelo per ottenere il Flock's Canvas Talisman e la Gowry's Bell Bearing
 # [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart)
 ### NPC influenzati dalla quest: [Rya](https://eldenring.wiki.fextralife.com/Rya), [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater)
 ### Azioni che non permettono di concludere la quest: Uccidere Boggart
+* Parla con Boggart alla [Boilprawn Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4549&code=mapA) a Liurnia
+* Acquista la Rya's Necklace e i Boiled Prawns da Boggart
+* Parla con Boggart alla [Outer Moat](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6133&code=mapA) a Leyndell
+* Se stai procedendo nella quest del [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater) e sei al punto in cui ti invade alla [Outer Moat](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4605&code=mapA), ascolta tutti i dialoghi di Boggart.
+* Ricarica l'area e interagisci con Boggart
+* Sconfiggi il [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater) (invasione)
+* Raccogli la Seedbed Curse e i drop dal cadavere di Boggart (ATTENZIONE: la Seedbed Curse ottenuta da Boggart non è obbligatoria per ottenere tutte le Seedbed Curse da consegnare al [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater))
+
+ATTENZIONE: è possibile salvare Boggart acquistando solo la Rya's Necklace quando lo incontri a Liurnia. Dopo aver completato la quest del [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater) torna da Boggart e acquista i Boiled Prawns per farlo spostare a Leyndell
 # [Latenna](https://eldenring.wiki.fextralife.com/Latenna)
 ### NPC influenzati dalla quest: nessuno
-### Azioni che non permettono di concludere la quest: Uccidere Latenna, arrivare ad Altus Plateau senza averle parlato
+### Azioni che non permettono di concludere la quest: Uccidere Latenna, arrivare ad Altus Plateau senza averle consegnato il Haligtree Secret Medallion (Right)
+* Parla con Latenna alla [Slumbering Wolf's Shack](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4274&code=mapA)
+* Ottieni il Haligtree Secret Medallion (Right) da [Albus](https://eldenring.wiki.fextralife.com/Albus) al [Village of Albinaurics](https://eldenring.wiki.fextralife.com/Interactive+Map?id=6122&code=mapA)
+* Consegna il Haligtree Secret Medallion (Right) a Latenna e promettile di portarla al Haligtree
+* Raggiungi il [Apostate Derelict](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2990&code=mapA) ed evoca Latenna davanti all'albinauro gigante
 # [Ensha](https://eldenring.wiki.fextralife.com/Ensha)
 ### NPC influenzati dalla quest: nessuno
 ### Azioni che non permettono di concludere la quest: Ottenere il Haligtree Secret Medallion (Right) dopo aver sconfitto [Maliketh](https://eldenring.wiki.fextralife.com/Maliketh,+the+Black+Blade)
+* Parla con Ensha a Roundtable Hold per ottenere il gesto "What Do You Want?"
+* Dopo aver ottenuto il Haligtree Secret Medallion (Right), sconfiggi Ensha a Roundtable Hold
 # [Sorcerer Rogier](https://eldenring.wiki.fextralife.com/Sorcerer+Rogier)
 ### NPC influenzati dalla quest: [Fia](https://eldenring.wiki.fextralife.com/Fia), [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
 ### Azioni che non permettono di concludere la quest: Uccidere Rogier, proseguire troppo presto nella quest di [Ranni](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
