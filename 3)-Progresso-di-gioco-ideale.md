@@ -136,8 +136,9 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Parla nuovamente di Blaidd con Iji
 # Nokron, Eternal City e Siofra Aqueduct
 * Ottieni la Fingerslayer Blade
-# Liurnia West
+# Liurnia of the Lakes West
 * Torna da Ranni, consegnale la Fingerslayer Blade e ottieni la Carian Inverted Statue
+* Interagisci con il cadavere di Pidia
 * Utilizza la Carian Inverted Statue nella Carian Study Hall ed esplora la zona
 * Ottieni il Cursemark of Death
 * Aiuta Alexander
