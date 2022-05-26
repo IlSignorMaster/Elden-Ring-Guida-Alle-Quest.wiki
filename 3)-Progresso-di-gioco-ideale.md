@@ -76,7 +76,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Vai alla grazia East Raya Lucaria Gate e parla con Boc
 * Siediti alla grazia e parla di Boc con Melina
 # Roundtable Hold
-* Parla più volte con Fia e Rogier per proseguire le loro quest
+* Parla più volte con Fia e Rogier per proseguire le loro quest. Ricarica l'area se necessario
 # Liurnia of the Lakes West
 * Trova il Village of Albinaurics e parla con Nepheli Loux
 * Ottieni la Secret Medallion Key da Albus
