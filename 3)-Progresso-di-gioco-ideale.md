@@ -82,7 +82,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Ottieni la Secret Medallion Key da Albus
 * Torna a parlare con Latenna
 * Vai alla Revenger's Shack e sconfiggi Edgar (invasore)
-* Vai alla grazia Gate Town Bridge e consegna la Shabriri Grape a Hyetta
+* Vai alla grazia Gate Town Bridge e consegna la Shabriri Grape a Hyetta. Ricarica l'area e parla di nuovo con Hyetta
 * Vai alla Bellum Church e consegna la Fingerprint Grape a Hyetta
 * Vai alla Chapel of Anticipation e ottieni The Stormhawk King
 * Parla con Iji
