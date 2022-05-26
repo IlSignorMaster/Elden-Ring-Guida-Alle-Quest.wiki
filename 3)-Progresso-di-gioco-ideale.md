@@ -75,6 +75,8 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Vai alla Church of Vows e ottieni il Gold Sewing Needle
 * Vai alla grazia East Raya Lucaria Gate e parla con Boc
 * Siediti alla grazia e parla di Boc con Melina
+#Liurnia of the Lakes South
+* Parla con Varre
 # Roundtable Hold
 * Parla più volte con Fia e Rogier per proseguire le loro quest. Ricarica l'area se necessario
 # Liurnia of the Lakes West
