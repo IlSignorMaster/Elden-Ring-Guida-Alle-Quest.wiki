@@ -245,7 +245,7 @@ ATTENZIONE: se [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd) o [Iji](ht
   * [Gideon Ofnir[(https://eldenring.wiki.fextralife.com/Gideon+Ofnir)
   * [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater) (intteromperà la sua quest)
 * Trova la [stanza segreta](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8839&code=mapA) di Seluvis nascosta da un pavimento illusorio nelle rovine tra Ranni's Rise e Renna's Rise e trova il manichino di Sellen nascosto dietro una parete illusoria
-* Parla con Seluvis e acquista tutte le magie e i manichini
+* Parla con Seluvis e acquista tutte le magie e i manichini (dopo aver acquistato il primo sarà necessario ricaricare l'area per poter acquistare anche il secondo)
 * Parla di nuovo con Seluvis
 * Ottieni la [Amber Starlight](https://eldenring.wiki.fextralife.com/Interactive+Map?id=5766&code=mapA) ad Altus Plateau ([Pidia](https://eldenring.wiki.fextralife.com/Interactive+Map?id=2920&code=mapA) vende la Weathered Map che indica in quale porzione di mappa si trova)
 * Consegna la Amber Starlight a Seluvis
