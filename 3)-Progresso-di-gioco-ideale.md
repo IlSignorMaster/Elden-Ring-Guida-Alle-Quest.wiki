@@ -111,6 +111,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * _**Somministra la Amber Daught a Ranni**_
 * _**Parla con Ranni**_
 * _**Torna alla Seluvis's Rise e ottieni il suo set dal suo cadavere**_
+* Interagisci con il cadavere di Pidia
 # Liurnia of the Lakes East
 * Richiedi l'assoluzione alla Church of Vows per continuare la quest di Ranni
 # Rundtable Hold
@@ -136,7 +137,6 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Ottieni la Fingerslayer Blade
 # Liurnia of the Lakes West
 * Torna da Ranni, consegnale la Fingerslayer Blade e ottieni la Carian Inverted Statue
-* Interagisci con il cadavere di Pidia
 * Utilizza la Carian Inverted Statue nella Carian Study Hall ed esplora la zona
 * Ottieni il Cursemark of Death
 * Aiuta Alexander
