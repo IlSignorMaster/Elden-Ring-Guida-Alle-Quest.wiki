@@ -97,11 +97,9 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * _**Parla con Seluvis e ottieni la Seluvis's Potion (ATTENZIONE: proseguire nella quest di Seluvis potrebbe interrompere la quest di Ranni. Per poter continuare la quest di Ranni dopo aver concluso la quest di Seluvis, basta chiedere l'assoluzione alla Church of Vows)**_
 # Roundtable Hold
 * Consegna la Seluvi's Potion a Gideon Ofnir
-# Limgrave East
-* Parla con Sellen e ottieni informazioni su Radahn
 # Liurnia of the Lakes West
 * _**Trova la stanza segreta di Seluvis nascosta da un pavimento illusorio nelle rovine tra Ranni's Rise e Renna's Rise e trova il manichino di Sellen nascosto dietro una parete illusoria**_
-* _**Parla con Seluvis e acquista tutte le magie e i manichini**_
+* _**Parla con Seluvis e acquista tutte le magie e i manichini (dopo aver acquistato il primo sarà necessario ricaricare l'area per poter acquistare anche il secondo)**_
 * _**Parla di nuovo con Seluvis**_
 * _**Visita Altus Plateau**_
 # Altus Plateau
