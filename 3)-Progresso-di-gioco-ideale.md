@@ -81,6 +81,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Parla più volte con Fia e Rogier per proseguire le loro quest. Ricarica l'area se necessario
 # Liurnia of the Lakes West
 * Trova il Village of Albinaurics e parla con Nepheli Loux
+* Sconfiggi l'Omenkiller
 * Ottieni la Secret Medallion Key da Albus
 * Torna a parlare con Latenna
 * Vai alla Revenger's Shack e sconfiggi Edgar (invasore)
@@ -114,9 +115,8 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Richiedi l'assoluzione alla Church of Vows per continuare la quest di Ranni
 # Rundtable Hold
 * Parla con Rogier
-* Consegna a Gideon la Seluvis's Potion
+* Parla con Nepheli Loux e Gideon
 * Consegna The Stormhawk King a Nepheli Loux
-* Parla più volte con Nepheli Loux e Gideon
 # Siofra River Underground
 * Parla con Blaidd
 # Caelid South
