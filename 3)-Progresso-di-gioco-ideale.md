@@ -135,8 +135,6 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Vai alla Forlorn Hound Evergaol e libera Blaidd
 # Liurnia of the Lakes West
 * Parla nuovamente di Blaidd con Iji
-# Nokron, Eternal City e Siofra Aqueduct
-* Ottieni la Fingerslayer Blade
 # Roundtable Hold
 * Parla con Corhyn a Roundtable Hold per iniziare la sua quest (la quest inizia anche se sconfiggi Mad Tongue Alberich al piano inferiore di Roundtable Hold e ottieni il Cipher Pata)
 * Interagisci con il cadavere di Rogier
@@ -144,6 +142,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Ricarica l'area per proseguire le quest di Fia e D
 # Nokron, Eternal City
 * Consegna il Twinned Set al gemello di D
+* Ottieni la Fingerslayer Blade
 # Liurnia of the Lakes West
 * Torna da Ranni, consegnale la Fingerslayer Blade e ottieni la Carian Inverted Statue
 * Utilizza la Carian Inverted Statue nella Carian Study Hall ed esplora la zona
