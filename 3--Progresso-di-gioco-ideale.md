@@ -109,7 +109,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà di portarti a Volcano Manor. Non bisogna parlare con lei qui)
 * Riposa alla prima grazia disponibile
 * _**Ottieni la Amber Starlight (Pidia vende la Weathered Map che indica in quale porzione di mappa si trova)**_
-# _**Liurnia of the Lakes West**_
+# **Liurnia of the Lakes West**
 * _**Consegna la Amber Starlight a Seluvis**_
 * _**Ricarica l'area e ottieni la Amber Draught**_
 * _**Somministra la Amber Daught a Ranni**_
