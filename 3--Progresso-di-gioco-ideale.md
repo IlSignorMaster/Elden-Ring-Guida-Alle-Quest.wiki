@@ -196,6 +196,8 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Bernahl e ottieni Letter to Bernahl
 * Completa la richiesta di Patches
 * Completa la richesta di Bernahal
+* Parla con tutti gli NPC
+* Parla a Tanith di Rya
 * Ottieni la Serpent's Amnion e consegnala a Rya
 * Parla con Tanith e ottieni il Tonic of Forgetfulness
 * Trova Rya e parlale. Ti chiederà di ucciderla e avrai tre possibilità:
