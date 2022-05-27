@@ -104,6 +104,8 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * _**Parla di nuovo con Seluvis**_
 * _**Visita Altus Plateau**_
 # Altus Plateau
+ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà di portarti a Volcano Manor. Non bisogna parlare con lei qui)
+* Riposa alla prima grazia
 * _**Ottieni la Amber Starlight (Pidia vende la Weathered Map che indica in quale porzione di mappa si trova)**_
 # _**Liurnia of the Lakes West**_
 * _**Consegna la Amber Starlight a Seluvis**_
@@ -135,6 +137,12 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Parla nuovamente di Blaidd con Iji
 # Nokron, Eternal City e Siofra Aqueduct
 * Ottieni la Fingerslayer Blade
+# Roundtable Hold
+* Parla con Corhyn a Roundtable Hold per iniziare la sua quest (la quest inizia anche se sconfiggi Mad Tongue Alberich al piano inferiore di Roundtable Hold e ottieni il Cipher Pata)
+* Ottieni il Weathered Dagger da Fia e consegnalo a D
+* Ricarica l'area per proseguire le quest di Fia e D
+# Nokron, Eternal City
+* Consegna il Twinned Set al gemello di D
 # Liurnia of the Lakes West
 * Torna da Ranni, consegnale la Fingerslayer Blade e ottieni la Carian Inverted Statue
 * Utilizza la Carian Inverted Statue nella Carian Study Hall ed esplora la zona
@@ -160,15 +168,6 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 # Liurnia of the Lakes West
 * Vai alla Ranni's Rise e sconfiggi Blaidd
 * Parla con Iji e ricarica l'area per ottenere il suo elmo e la sua Bell Bearing
-# Altus Plateau
-ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà di portarti a Volcano Manor. Non bisogna parlare con lei qui)
-* Riposa alla prima grazia
-# Roundtable Hold
-* Parla con Corhyn a Roundtable Hold per iniziare la sua quest (la quest inizia anche se sconfiggi Mad Tongue Alberich al piano inferiore di Roundtable Hold e ottieni il Cipher Pata)
-* Ottieni il Weathered Dagger da Fia e consegnalo a D
-* Ricarica l'area per proseguire le quest di Fia e D
-# Nokron, Eternal City
-* Consegna il Twinned Set al gemello di D
 # Altus Plateau
 * Parla con Millicent (se non la trovi, Millicent potrebbe essere alla Gowry's Shack a Caelid)
 * Ottieni la Valkyrie's Prosthesis al Shaded Castle e consegnala a Millicent (dopo averlo fatto si sblocca un nuovo dialogo e un nuovo incantesimo da Gowry)
