@@ -184,8 +184,8 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 # Roundtable Hold
 * Parla con il Dung Eater
 # Mt Gelmir
-* Parla con Alexander
 * Segui le pietre luminose per iniziare la quest di Patches
+* Parla con Alexander
 * Raggiungi Volcano Manor
 * Parla con tuti gli NPC a Volcano Manor e accetta la prima richiesta di Tanith
 * Completa la richiesta di Tanith
