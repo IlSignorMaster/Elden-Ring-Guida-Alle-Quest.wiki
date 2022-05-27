@@ -139,6 +139,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Ottieni la Fingerslayer Blade
 # Roundtable Hold
 * Parla con Corhyn a Roundtable Hold per iniziare la sua quest (la quest inizia anche se sconfiggi Mad Tongue Alberich al piano inferiore di Roundtable Hold e ottieni il Cipher Pata)
+* Interagisci con il cadavere di Rogier
 * Ottieni il Weathered Dagger da Fia e consegnalo a D
 * Ricarica l'area per proseguire le quest di Fia e D
 # Nokron, Eternal City
