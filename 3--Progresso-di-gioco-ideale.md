@@ -177,11 +177,12 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Corhyn
 * Vai alla Second Church of Marika e parla con Yura
 * Vai a Dominula, Windmill Village
+* Trova Goldmask
 * Sconfiggi il Godskin Apostle e ricarica l'area
 * Parla con Millicent
-* Trova Goldmask e riferisci a Corhyn
+* Parla con Corhyn
 * Torna dove hai trovato Goldmask e parla con Corhyn
-* Roundtable Hold
+# Roundtable Hold
 * Parla con il Dung Eater
 # Mt Gelmir
 * Parla con Alexander
