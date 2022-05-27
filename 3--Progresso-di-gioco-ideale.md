@@ -204,18 +204,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
   * Se la uccidi otterrai il Daedicar's Woe
   * Se le consegni il Tonic of Forgrtfulness si addormenterà e dopo aver sconfitto Rykard tornerà alla sua posizione originale a Volcano Manor. Ricaricando l'area sarà andata via lasciando indietro il Daedicar's Woe
   * Se non fai nulla, dopo aver sconfitto Rykard, torna a parlarle. Ricaricando l'area sarà andata via lasciando indietro il Daedicar's Woe e la Zoraya's Letter
-* Completa la terza richiesta di Tanith
-* Parla con Diallos a Volcano Manor
-* Vai allo Shaded Castle e parla con Patches
-* Consegna le Dancer Castanets a Tanith
-* Uccidi Rykard
-* Parla con Tanith a Volcano Manor
-* Torna nell'arena di Rykard, uccidi Tanith e sopravvivi all'invasione
 * Tova Sorcerer Azur e ottieni la Comet Azur
-# Liurnia of the Lakes East
-* Vai a Jarburg e parla con Jar Bairn
-* Parla con Diallos
-* Ricarica l'area (potresti dover ricaricare più volte) e parla con Jar Bairn e Diallos
 # Limgrave East
 * Parla con Sellen
 # Caelid
@@ -247,6 +236,18 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Sconfiggi Morgott
 # Stormveil Castle
 * Vai alla Throne Room e parla con Nepheli Loux, Kenneth Haight e Gostoc
+# Mt Gelmir
+* Completa la terza richiesta di Tanith
+* Parla con Diallos a Volcano Manor
+* Vai allo Shaded Castle e parla con Patches
+* Consegna le Dancer Castanets a Tanith
+* Uccidi Rykard
+* Parla con Tanith a Volcano Manor
+* Torna nell'arena di Rykard, uccidi Tanith e sopravvivi all'invasione
+# Liurnia of the Lakes East
+* Vai a Jarburg e parla con Jar Bairn
+* Parla con Diallos
+* Ricarica l'area (potresti dover ricaricare più volte) e parla con Jar Bairn e Diallos
 # Mountaintops of the Giants
 * Parla con Shabriri
 * Parla con Corhyn
