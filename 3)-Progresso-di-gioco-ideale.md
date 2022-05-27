@@ -130,7 +130,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 # Liurnia of the Lakes West
 * Parla di Blaidd con Iji
 # Limgrave South
-* Vai alla Forlorn Hound Evergoal e libera Blaidd
+* Vai alla Forlorn Hound Evergaol e libera Blaidd
 # Liurnia of the Lakes West
 * Parla nuovamente di Blaidd con Iji
 # Nokron, Eternal City e Siofra Aqueduct
