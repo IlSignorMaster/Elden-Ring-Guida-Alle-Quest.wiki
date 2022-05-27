@@ -2,7 +2,7 @@ In questa sezione è riportato l'ordine di esplorazione ideale delle regioni del
 
 I confini delle regioni dell'Interregno puoi trovarli [qui](https://eldenring.wiki.fextralife.com/file/Elden-Ring/game_progress_route_map_elden_ring_wiki_guide_2560px.jpg?v=1648007543931)
 
-ATTENZIONE: Questa sezione è scritta per dare solo una linea guida e presuppone che abbiate già finito il gioco almeno una volta o che lo conosciate bene. I vari passaggi non contengono posizioni precise. Se doveste aver bisogno di sapere precisamente dove trovare oggetti o NPC consultate anche la [guida alle quest degli NPC](https://github.com/IlSignorMaster/Elden-Ring-Guida-Alle-Quest/wiki/1)-Quest-NPC)
+ATTENZIONE: Questa sezione è scritta per dare solo una linea guida e presuppone che abbiate già finito il gioco almeno una volta o che lo conosciate bene. I vari passaggi non contengono posizioni precise. Se doveste aver bisogno di sapere precisamente dove trovare oggetti o NPC consultate anche la [guida alle quest degli NPC](https://github.com/IlSignorMaster/Elden-Ring-Guida-Alle-Quest/wiki/1---Quest-NPC)
 # Regioni che non presentano eventi di quest
 * Stormhill
 * Dragonbarrow
