@@ -190,7 +190,11 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con tuti gli NPC a Volcano Manor e accetta la prima richiesta di Tanith
 * Completa la richiesta di Tanith
 * Parla con tutti gli NPC a Volcano manor e accetta la seconda richiesta di Tanith
+* Completa la seconda richiesta di Tanith
+* Parla con Rya
+* Parla con Patches e ottieni Letter to Patches
 * Parla con Bernahl e ottieni Letter to Bernahl
+* Completa la richiesta di Patches
 * Completa la richesta di Bernahal
 * Ottieni la Serpent's Amnion e consegnala a Rya
 * Parla con Tanith e ottieni il Tonic of Forgetfulness
