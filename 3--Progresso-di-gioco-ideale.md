@@ -199,7 +199,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con tutti gli NPC
 * Parla a Tanith di Rya
 * Ottieni la Serpent's Amnion e consegnala a Rya
-* Parla con Tanith e ottieni il Tonic of Forgetfulness
+* Ricarica l'area, parla con Tanith e ottieni il Tonic of Forgetfulness
 * Trova Rya e parlale. Ti chiederà di ucciderla e avrai tre possibilità:
   * Se la uccidi otterrai il Daedicar's Woe
   * Se le consegni il Tonic of Forgrtfulness si addormenterà e dopo aver sconfitto Rykard tornerà alla sua posizione originale a Volcano Manor. Ricaricando l'area sarà andata via lasciando indietro il Daedicar's Woe
