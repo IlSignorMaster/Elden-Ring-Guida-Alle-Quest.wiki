@@ -126,7 +126,7 @@ _**ATTENZIONE: la quest di Seluvis influisce sulla quest di Ranni. I passaggi pe
 * Parla più volte con Gowry e Millicent
 * Parla con Alexander e Blaidd al Redmane Castle
 * Sconfiggi Radahn
-* Parla con Alexander e Blaidd nell'arena di Radahn
+* Parla con Alexander e Blaidd nell'arena di Radahn (se l'evento del festival non è attivo sblocca una grazia qualsiasi ad Altus Plateau)
 # Liurnia of the Lakes West
 * Parla di Blaidd con Iji
 # Limgrave South
