@@ -140,7 +140,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Interagisci con il cadavere di Rogier
 * Ottieni il Weathered Dagger da Fia e consegnalo a D
 * Ricarica l'area per proseguire le quest di Fia e D
-# Nokron, Eternal City
+# Nokron, Eternal City e Siofra Aqueduct
 * Consegna il Twinned Set al gemello di D
 * Ottieni la Fingerslayer Blade
 # Liurnia of the Lakes West
