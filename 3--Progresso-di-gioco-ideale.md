@@ -225,7 +225,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
   * Se decidi di aiutare Sellen, parla con lei e ricarica l'area
   * Se decidi di aiutare Jerren, ricarica l'area e parla con lui
 # Roundtable Hold
-* Parla con il Dung eater e ottieni la Sewer-Gaol Key
+* Parla con il Dung Eater e ottieni la Sewer-Gaol Key
 # Subterranean Shunning-Grounds
 * Trova il corpo del Dung Eater
 # Roundtable Hold
@@ -238,6 +238,10 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla di nuovo con Boc
 * Trova Corhyn e Goldmask
 * Sconfiggi Morgott
+# Roundtable Hold
+* Parla con il Dung Eater
+# Subterranean Shunning-Grounds
+* Consegna 5 Seedbed Curse al corpo del Dung Eater
 # Stormveil Castle
 * Vai alla Throne Room e parla con Nepheli Loux, Kenneth Haight e Gostoc
 # Mt Gelmir
