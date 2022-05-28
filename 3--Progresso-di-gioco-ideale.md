@@ -225,7 +225,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
   * Se decidi di aiutare Sellen, parla con lei e ricarica l'area
   * Se decidi di aiutare Jerren, ricarica l'area e parla con lui
 # Roundtable Hold
-* Parla con il Dung eater e ottieni la Sewer_Gaol Key
+* Parla con il Dung eater e ottieni la Sewer-Gaol Key
 # Subterranean Shunning-Grounds
 * Trova il corpo del Dung Eater
 # Roundtable Hold
