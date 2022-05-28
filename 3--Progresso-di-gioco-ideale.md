@@ -182,7 +182,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Trova Goldmask e riferisci a Corhyn
 * Torna dove hai trovato Goldmask e parla con Corhyn
 # Roundtable Hold
-* Parla con il Dung Eater
+* Parla con il Dung Eater e ottieni la Sewer_Gaol Key (sarà necessario avere almeno una Seedbed Curse
 # Mt Gelmir
 * Segui le pietre luminose per iniziare la quest di Patches
 * Parla con Alexander
