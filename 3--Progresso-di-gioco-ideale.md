@@ -223,7 +223,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 # Raya Lucaria Academy
 * Troverai due simboli di evocazione:
   * Se decidi di aiutare Sellen, parla con lei e ricarica l'area
-  * Se decidi di aiutare Jerren, ricarica l'area e parla con lui
+  * Se decidi di aiutare Jerren, parla con lui
 # Roundtable Hold
 * Parla con il Dung Eater e ottieni la Sewer-Gaol Key
 # Subterranean Shunning-Grounds
