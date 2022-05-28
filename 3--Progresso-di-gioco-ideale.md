@@ -213,12 +213,12 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Sellen
 # Limgrave South
 * Vai alle Witchbane Ruins e interagisci con il corpo di Sellen
-# Liurnia of the Lakes West
-* Vai nella stanza segreta di Seluvis e interagisci con il manichino di Sellen
 # Caelid South
 * Vai alla grazia Chamber Outside the Plaza e parla con Jerren
 # Limgrave South
 * Vai alle Witchbane Ruins e parla con Jerren
+# Liurnia of the Lakes West
+* Vai nella stanza segreta di Seluvis e interagisci con il manichino di Sellen
 # Raya Lucaria Academy
 * Troverai due simboli di evocazione:
   * Se decidi di aiutare Sellen, parla con lei e ricarica l'area
