@@ -321,7 +321,7 @@ ATTENZIONE: se non dovesse apparire in nessuna di queste due posizioni utilizza 
 # [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater)
 ### NPC influenzati dalla quest: [Blackguard Big Boggart](https://eldenring.wiki.fextralife.com/Blackguard+Big+Boggart), [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Seluvis), [Roderika](https://eldenring.wiki.fextralife.com/Roderika) (dialoghi unici nelle varie fasi della quest indicati con *)
 ### Azioni che non permettono di concludere la quest: Uccidere il corpo del Dung Eater, consegnargli la Seluvis's Potion
-* Dopo aver raggiunto Leyndell, Dung Eater apparirà a Roundtable Hold (*)
+* Dopo aver raggiunto Altus Plateau, Dung Eater apparirà a Roundtable Hold (*)
 * Ottieni una Seedbed Curse e mostrala al Dung Eater, otterrai la Sewer-Gaol Key
 * Libera e parla con il corpo del Dung Eater nelle [Subterranean Shunning-Grounds](https://eldenring.wiki.fextralife.com/Interactive+Map?id=4603&code=mapA)
 * Torna nella stanza dove si trovava a Roundhold Table e interagisci con il suo messaggio di sfida (*)
