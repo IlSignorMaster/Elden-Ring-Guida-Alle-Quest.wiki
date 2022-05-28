@@ -231,8 +231,9 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 # Roundtable Hold
 * Interagisci con il messaggio del Dung Eater
 # Leyndell, Royal Capital
-* Trova Boggart
-* Verrai invaso dal Dung Eater
+* Parla con Boggart
+* Ricarica l'area e parla con Boggart
+* Sopravvivi all'invasione del Dung Eater
 * Parla con Boc e usa davanti a lui la Pratting Plate: "You're Beautiful"
 * Parla di nuovo con Boc
 * Trova Corhyn e Goldmask
