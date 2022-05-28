@@ -229,7 +229,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 # Subterranean Shunning-Grounds
 * Trova il corpo del Dung Eater
 # Roundtable Hold
-* Parla con il Dung Eater
+* Interagisci con il messaggio del Dung Eater
 # Leyndell, Royal Capital
 * Trova Boggart
 * Verrai invaso dal Dung Eater
