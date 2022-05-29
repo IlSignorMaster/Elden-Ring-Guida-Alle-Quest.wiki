@@ -236,7 +236,9 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Sopravvivi all'invasione del Dung Eater
 * Parla con Boc e usa davanti a lui la Pratting Plate: "You're Beautiful"
 * Parla di nuovo con Boc
-* Trova Corhyn e Goldmask
+* Parla con Corhyn
+* Usa Law of Regression davanti alla statua di Radagon (sarà necessario leggere il messaggio a terra prima e dopo aver usato l'incantesimo)
+* Parla con Goldmask e Coryhn
 * Sconfiggi Morgott
 # Roundtable Hold
 * Parla con il Dung Eater
