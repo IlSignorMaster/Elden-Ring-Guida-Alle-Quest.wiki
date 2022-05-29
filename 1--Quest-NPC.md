@@ -235,7 +235,7 @@ ATTENZIONE: se [Blaidd](https://eldenring.wiki.fextralife.com/Blaidd) o [Iji](ht
 * Ottieni The Stormhawk King alla [Chapel of Anticipation](https://eldenring.wiki.fextralife.com/Interactive+Map?id=1371&code=mapA)
 * Consegnale The Stormhawk King
 * Completa la quest di [Kenneth Haight](https://eldenring.wiki.fextralife.com/Kenneth+Haight)
-* Vai alla [Throne Room](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8836&code=mapA) a Stormveil Castle e parla con lei (ATTENZIONE: per trovare Nepheli Loux alla Throne Room è necessario aver sconfitto [Morgott](https://eldenring.wiki.fextralife.com/Morgott+the+Omen+King) e [Baneful Shadow](https://eldenring.wiki.fextralife.com/Baleful+Shadow)
+* Vai alla [Throne Room](https://eldenring.wiki.fextralife.com/Interactive+Map?id=8836&code=mapA) a Stormveil Castle e parla con lei (ATTENZIONE: per trovare Nepheli Loux alla Throne Room è necessario aver sconfitto [Morgott](https://eldenring.wiki.fextralife.com/Morgott+the+Omen+King) e [Baneful Shadow](https://eldenring.wiki.fextralife.com/Baleful+Shadow) e aver raggiunto Crumbling Farum Azula
 # [Preceptor Seluvis](https://eldenring.wiki.fextralife.com/Seluvis)
 ### NPC influenzati dalla quest: [Nepheli Loux](https://eldenring.wiki.fextralife.com/Nepheli+Loux), [Dung Eater](https://eldenring.wiki.fextralife.com/Dung+Eater), [Ranni the Witch](https://eldenring.wiki.fextralife.com/Ranni+the+Witch)
 ### Azioni che non permettono di concludere la quest: Uccidere Seluvis
