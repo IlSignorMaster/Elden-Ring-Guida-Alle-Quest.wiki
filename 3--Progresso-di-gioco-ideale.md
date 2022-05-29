@@ -244,20 +244,23 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con il Dung Eater
 # Stormveil Castle
 * Vai alla Throne Room e parla con Nepheli Loux, Kenneth Haight e Gostoc
+# Mountaintops of the Giants
+* Parla con Shabriri
+* Parla con Millicent
 # Mt Gelmir
 * Completa la terza richiesta di Tanith
-* Parla con Diallos a Volcano Manor
-* Vai allo Shaded Castle e parla con Patches
-* Consegna le Dancer Castanets a Tanith
+* Parla con Patches
+* Parla con Diallos
 * Uccidi Rykard
 * Parla con Tanith a Volcano Manor
+* Vai allo Shaded Castle e parla con Patches
+* Consegna le Dancer Castanets a Tanith
 * Torna nell'arena di Rykard, uccidi Tanith e sopravvivi all'invasione
 # Liurnia of the Lakes East
 * Vai a Jarburg e parla con Jar Bairn
 * Parla con Diallos
 * Ricarica l'area (potresti dover ricaricare più volte) e parla con Jar Bairn e Diallos
-# Mountaintops of the Giants
-* Parla con Shabriri
+# Mountaintops of Giants
 * Parla con Corhyn
 * Sconfiggi il Fire Giant ma non proseguire verso la fornace
 # Consecrated Snowfield
