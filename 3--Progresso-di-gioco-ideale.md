@@ -266,6 +266,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Jar Bairn
 # Mountaintops of Giants
 * Parla con Corhyn
+* Ottieni l'altra metà del Haligtree Secret Medallion
 * Sconfiggi il Fire Giant ma non proseguire verso la fornace
 # Consecrated Snowfield
 * Vai all'Apostate Derelict ed evoca Latenna
