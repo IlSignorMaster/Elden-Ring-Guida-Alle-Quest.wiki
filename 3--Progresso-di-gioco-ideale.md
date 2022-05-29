@@ -258,7 +258,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Torna nell'arena di Rykard
 * Consegna le Dancer Castanets a Tanith
 * Uccidi Tanith e sopravvivi all'invasione
-* Se non l'hai ancora fatto, concludi la quest di Rya
+* Se non l'hai ancora fatto, concludi la quest di Rya (se hai ancora la possibilità di consegnare il Tonic of Forgetfulness ma non è il finale di quest che desideri, ricarica l'area)
 # Liurnia of the Lakes East
 * Vai a Jarburg e parla con Jar Bairn
 * Parla con Diallos
