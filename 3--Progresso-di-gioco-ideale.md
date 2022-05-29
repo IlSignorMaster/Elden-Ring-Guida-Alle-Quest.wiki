@@ -252,7 +252,8 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Patches
 * Parla con Diallos
 * Uccidi Rykard
-* Parla con Tanith a Volcano Manor
+* Parla con Tanith
+* Parla con Patches
 * Vai allo Shaded Castle e parla con Patches
 * Consegna le Dancer Castanets a Tanith
 * Torna nell'arena di Rykard, uccidi Tanith e sopravvivi all'invasione
