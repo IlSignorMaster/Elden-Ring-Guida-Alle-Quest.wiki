@@ -260,7 +260,10 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 # Liurnia of the Lakes East
 * Vai a Jarburg e parla con Jar Bairn
 * Parla con Diallos
-* Ricarica l'area (potresti dover ricaricare più volte) e parla con Jar Bairn e Diallos
+* Ricarica l'area (sarà necessario ricaricare più volte) e parla con Jar Bairn e Diallos
+* Ricarica l'area e parla con Jar Bairn e Diallos
+* Ricarica e interagisci con il cadavere di Diallos
+* Parla con Jar Bairn
 # Mountaintops of Giants
 * Parla con Corhyn
 * Sconfiggi il Fire Giant ma non proseguire verso la fornace
@@ -289,7 +292,7 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Vai alla Throne Room e parla con Nepheli Loux, Kenneth Haight e Gostoc
 # Liurnia of the Lakes East
 * Parla con Jar Bairn a Jarburg e consegnagli le Alexander's Innards
-* Ricarica l'area e raccogli gli oggetti da Jar Bairn e Diallos
+* Ricarica l'area e raccogli gli oggetti dove si trovava Jar Bairn
 # Leyndell, Capital of Ash
 * Parla con Goldmask
 * Ricarica l'area per ottenere il suo set
