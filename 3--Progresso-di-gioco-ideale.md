@@ -242,8 +242,6 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Sconfiggi Morgott
 # Roundtable Hold
 * Parla con il Dung Eater
-# Stormveil Castle
-* Vai alla Throne Room e parla con Nepheli Loux, Kenneth Haight e Gostoc
 # Mountaintops of the Giants
 * Parla con Shabriri
 * Parla con Millicent
@@ -284,8 +282,11 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Accetta la sfida di Alexander
 * Sconfiggi Bernahl (invasione)
 * Sconfiggi Maliketh (se avrai consegnato tutte le radici mortali a Gurranq avrà un dialogo unico)
+# Stormveil Castle
 # Roundtable Hold
 * Parla con Roderica e Hewg
+# Stormveil Castle
+* Vai alla Throne Room e parla con Nepheli Loux, Kenneth Haight e Gostoc
 # Liurnia of the Lakes East
 * Parla con Jar Bairn a Jarburg e consegnagli le Alexander's Innards
 * Ricarica l'area e raccogli gli oggetti da Jar Bairn e Diallos
