@@ -257,6 +257,8 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Consegna le Dancer Castanets a Tanith
 * Uccidi Tanith e sopravvivi all'invasione
 * Se non l'hai ancora fatto, concludi la quest di Rya (se hai ancora la possibilità di consegnare il Tonic of Forgetfulness ma non è il finale di quest che desideri, ricarica l'area)
+# Limgrave West
+* Parla con Patches a Murkwater Cave (non attaccarlo durante la boss fight)
 # Liurnia of the Lakes East
 * Vai a Jarburg e parla con Jar Bairn
 * Parla con Diallos
@@ -279,6 +281,8 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
   * Se scegli di aiutare Millicent, parla con lei e ricarica l'area per ricevere il Rotten Winged Sword Insignia e il Unalloyed Gold Needle
   * Se scegli di invaderla otterrai Millicent's Prosthesis
 * Usa il Unalloyed Gold Needle sulla Scarlet Aeonia nell'arena di Malenia per ricevere il Miquella's Needle
+# Caelid South
+* Uccidi Gowry
 # Subterranean Shunning-Grounds
 * Torna dove hai trovato il corpo del Dung Eater e consegnagli cinque Seedbed Curse
 * Ricarica l'area per ottenere il suo set
