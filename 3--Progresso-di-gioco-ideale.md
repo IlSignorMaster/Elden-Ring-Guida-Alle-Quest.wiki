@@ -290,7 +290,6 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Accetta la sfida di Alexander
 * Sconfiggi Bernahl (invasione)
 * Sconfiggi Maliketh (se avrai consegnato tutte le radici mortali a Gurranq avrà un dialogo unico)
-# Stormveil Castle
 # Roundtable Hold
 * Parla con Roderica e Hewg
 # Stormveil Castle
