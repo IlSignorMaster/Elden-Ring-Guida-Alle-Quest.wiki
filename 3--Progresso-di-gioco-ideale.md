@@ -255,8 +255,9 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Tanith
 * Parla con Patches
 * Vai allo Shaded Castle e parla con Patches
+* Torna nell'arena di Rykard
 * Consegna le Dancer Castanets a Tanith
-* Torna nell'arena di Rykard, uccidi Tanith e sopravvivi all'invasione
+* Uccidi Tanith e sopravvivi all'invasione
 # Liurnia of the Lakes East
 * Vai a Jarburg e parla con Jar Bairn
 * Parla con Diallos
