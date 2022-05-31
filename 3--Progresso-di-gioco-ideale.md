@@ -277,9 +277,9 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Invadi Varre
 # Miquella's Haligtree
 * Parla con Millicent
-* Più avanti troverai due simboli di evocazione:
-  * Se scegli di aiutare Millicent, parla con lei e ricarica l'area per ricevere il Rotten Winged Sword Insignia e il Unalloyed Gold Needle
-  * Se scegli di invaderla otterrai Millicent's Prosthesis
+* Intervieni in aiuto di Millicent
+* Parla con Millicent
+* Ricarica l'area e interagisci con il cadavere di Millicent
 * Usa il Unalloyed Gold Needle sulla Scarlet Aeonia nell'arena di Malenia per ricevere il Miquella's Needle
 # Caelid South
 * Uccidi Gowry
