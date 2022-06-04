@@ -298,10 +298,10 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Jar Bairn a Jarburg e consegnagli le Alexander's Innards
 * Ricarica l'area e raccogli gli oggetti dove si trovava Jar Bairn
 # Leyndell, Capital of Ash
-* Parla con Goldmask
-* Ricarica l'area per ottenere il suo set
 * Parla con Corhyn
 * Ricarica l'area per ottenere il suo set e la sua Bell Bearing
+* Interagisci con il cadavere di Goldmask
+* Ricarica l'area per ottenere il suo set
 # Subterranean Shunning-grounds
 * Colpisci l'altare nell'arena di Mohg ed esplora l'area sottostante
 * Parla con Hyetta
