@@ -195,7 +195,6 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Patches e ottieni Letter to Patches
 * Parla con Bernahl e ottieni Letter to Bernahl
 * Completa la richiesta di Patches
-* Completa la richesta di Bernahal
 * Parla con tutti gli NPC a Volcano Manor
 * Parla a Tanith di Rya
 * Ottieni la Serpent's Amnion e consegnala a Rya
@@ -239,9 +238,12 @@ ATTENZIONE: se si prende il Grand Lift to Altus incontrerai Rya che si offrirà 
 * Parla con Corhyn
 * Usa Law of Regression davanti alla statua di Radagon (sarà necessario leggere il messaggio a terra prima e dopo aver usato l'incantesimo)
 * Parla con Goldmask e Coryhn
+* Completa la richesta di Bernahal
 * Sconfiggi Morgott
 # Roundtable Hold
 * Parla con il Dung Eater
+# Mt Gelmir
+* Parla con Bernahal
 # Mountaintops of the Giants
 * Parla con Shabriri
 * Parla con Millicent
